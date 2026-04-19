@@ -1,0 +1,42 @@
+[
+  {
+    "method": "POST",
+    "url": "The operation was aborted.",
+    "service_method": "o",
+    "body": "<var:l>",
+    "line": 564
+  },
+  {
+    "method": "GET",
+    "url": "The operation was aborted.",
+    "service_method": "l",
+    "line": 564
+  },
+  {
+    "method": "GET",
+    "url": "The operation was aborted.",
+    "service_method": "l",
+    "headers": "n",
+    "line": 564
+  },
+  {
+    "method": "POST",
+    "url": "/.wf_graphql/csrf",
+    "service_method": "l",
+    "headers": "{\n  \"X-Requested-With\": \"XMLHttpRequest\"\n}",
+    "line": 564
+  },
+  {
+    "method": "GET",
+    "url": "The operation was aborted.",
+    "service_method": "l",
+    "headers": "n",
+    "line": 564
+  },
+  {
+    "method": "POST",
+    "url": "w--redirected-checked",
+    "body": "<var:t>",
+    "line": 359
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "method": "POST",
+    "url": "<apiBaseUrl>/flight-offers/create",
+    "service_method": "createOffer",
+    "body": "{ origin, originICAO, destination, destinationICAO, departureDate, departureTime, availableSeats, estimatedTotalCostPerHour, aircraftType, aircraftModel, description, ownerEmail, phoneNumber, termsAccepted, rodoAccepted, whatsAppEnabled, facebookUrl }",
+    "line": 59217
+  },
+  {
+    "method": "GET",
+    "url": "<apiBaseUrl>/airport",
+    "service_method": "getAirports",
+    "params": "{ keyword }",
+    "line": 62376
+  },
+  {
+    "method": "POST",
+    "url": "<apiBaseUrl>/newsletter/subscriber",
+    "service_method": "subscribeToMailing",
+    "body": "{ email }",
+    "line": 62405
+  },
+  {
+    "method": "GET",
+    "url": "<apiBaseUrl>/flight-offers",
+    "service_method": "getOffers",
+    "line": 65901
+  },
+  {
+    "method": "GET",
+    "url": "<apiBaseUrl>/flight-offers",
+    "service_method": "getOffersParams",
+    "params": "{ destination, origin, departureDate, page, size, sort }",
+    "line": 65913
+  },
+  {
+    "method": "POST",
+    "url": "<apiBaseUrl>/flight-offers/reply",
+    "service_method": "postFlightOfferReply",
+    "body": "{ flightOfferId, email, message, phoneNumber, rodoAccepted, termsAccepted }",
+    "line": 65928
+  },
+  {
+    "method": "POST",
+    "url": "<apiBaseUrl>/flight-offers/verify",
+    "service_method": "verifyOffer",
+    "body": "null",
+    "headers": "new Ii(this.tokenHeader + ': ' + this.token)",
+    "line": 67201
+  },
+  {
+    "method": "GET",
+    "url": "<apiBaseUrl>/flight-offers/my",
+    "service_method": "getMyOffer",
+    "headers": "new Ii(this.tokenHeader + ': ' + this.token)",
+    "line": 67209
+  },
+  {
+    "method": "GET",
+    "url": "<apiBaseUrl>/flight-offers/my",
+    "service_method": "getMyOffer",
+    "headers": "new Ii(this.tokenHeader + ': ' + this.token)",
+    "line": 67617
+  },
+  {
+    "method": "PUT",
+    "url": "<apiBaseUrl>/flight-offers/update",
+    "service_method": "updateOffer",
+    "body": "{ origin, originICAO, destination, destinationICAO, departureDate, departureTime, availableSeats, estimatedTotalCostPerHour, aircraftType, aircraftModel, description, phoneNumber, facebookUrl, whatsAppEnabled }",
+    "headers": "new Ii(this.tokenHeader + ': ' + this.token)",
+    "line": 67625
+  },
+  {
+    "method": "DELETE",
+    "url": "<apiBaseUrl>/flight-offers/delete",
+    "service_method": "deleteOffer",
+    "headers": "new Ii(this.tokenHeader + ': ' + this.token)",
+    "line": 67634
+  },
+  {
+    "method": "POST",
+    "url": "<apiBaseUrl>/passenger-request",
+    "service_method": "createFlightRequest",
+    "body": "{ email, departureLocation, passengerCount, expectations, newsletterAccepted, rodoAccepted, termsAccepted }",
+    "line": 68564
+  },
+  {
+    "method": "GET",
+    "url": "<apiBaseUrl>/passenger-request",
+    "service_method": "getFlightResponse",
+    "headers": "new Ii(this.tokenHeader + ': ' + this.token)",
+    "line": 69901
+  },
+  {
+    "method": "DELETE",
+    "url": "<apiBaseUrl>/passenger-request",
+    "service_method": "deleteFlightRequest",
+    "headers": "new Ii(this.tokenHeader + ': ' + this.token)",
+    "line": 69909
+  },
+  {
+    "method": "POST",
+    "url": "<apiBaseUrl>/review",
+    "service_method": "addReview",
+    "body": "{ name, rating, comment, email }",
+    "line": 70344
+  },
+  {
+    "method": "GET",
+    "url": "''.concat(this.prefix).concat(a).concat(this.suffix)",
+    "service_method": "getTranslation",
+    "line": 71049
+  }
+]

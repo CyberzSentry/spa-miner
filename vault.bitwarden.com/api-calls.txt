@@ -1,0 +1,1734 @@
+[1] POST /accounts/key-management/rotate-user-account-keys
+    method  : postUserKeyUpdate()
+    auth    : required
+    body    : <var:e>
+
+[2] POST /accounts/key-management/regenerate-keys
+    method  : regenerateUserAsymmetricKeys()
+    auth    : required
+    body    : <var:i>
+
+[3] GET /organizations/{param}/billing/vnext/warnings
+    method  : constructor()
+    auth    : required
+
+[4] POST /billing/preview-invoice/organizations/subscriptions/purchase
+    method  : constructor()
+    auth    : required
+    body    : { purchase, billingAddress }
+
+[5] POST /billing/preview-invoice/organizations/{param}/subscription/plan-change
+    method  : constructor()
+    auth    : required
+    body    : { plan, billingAddress }
+
+[6] POST /billing/preview-invoice/organizations/{param}/subscription/update
+    method  : constructor()
+    auth    : required
+    body    : { update }
+
+[7] POST /billing/preview-invoice/premium/subscriptions/purchase
+    method  : constructor()
+    auth    : required
+    body    : { additionalStorage, billingAddress }
+
+[8] POST /billing/preview-invoice/premium/subscriptions/upgrade
+    method  : constructor()
+    auth    : required
+    body    : { targetProductTierType, billingAddress }
+
+[9] POST /request-access/request-sm-access
+    method  : requestSMAccessFromAdmins()
+    auth    : required
+    body    : <var:e>
+
+[10] GET /providers/{param}/billing/vnext/warnings
+    method  : constructor()
+    auth    : required
+
+[11] POST /organizations/{param}/collections/bulk-access
+    method  : bulkAssignAccess()
+    auth    : required
+    body    : <var:r>
+
+[12] GET /organizations/{param}/users/{param}?{param}
+    method  : getOrganizationUser()
+    auth    : required
+
+[13] GET /organizations/{param}/users?{param}
+    method  : getAllUsers()
+    auth    : required
+
+[14] GET /organizations/{param}/users/mini-details
+    method  : getAllMiniUserDetails()
+    auth    : required
+
+[15] GET /organizations/{param}/users/{param}/reset-password-details
+    method  : getOrganizationUserResetPasswordDetails()
+    auth    : required
+
+[16] POST /organizations/{param}/users/account-recovery-details
+    method  : getManyOrganizationUserAccountRecoveryDetails()
+    auth    : required
+    body    : <new x(...)>
+
+[17] POST /organizations/{param}/users/invite
+    method  : postOrganizationUserInvite()
+    auth    : required
+    body    : <var:t>
+
+[18] POST /organizations/{param}/users/{param}/reinvite
+    method  : postOrganizationUserReinvite()
+    auth    : required
+
+[19] POST /organizations/{param}/users/reinvite
+    method  : postManyOrganizationUserReinvite()
+    auth    : required
+    body    : <new x(...)>
+
+[20] POST /organizations/{param}/users/{param}/accept-init
+    method  : postOrganizationUserAcceptInit()
+    auth    : required
+    body    : <var:i>
+
+[21] POST /organizations/{param}/users/{param}/accept
+    method  : postOrganizationUserAccept()
+    auth    : required
+    body    : <var:i>
+
+[22] POST /organizations/{param}/users/{param}/confirm
+    method  : postOrganizationUserConfirm()
+    auth    : required
+    body    : <var:i>
+
+[23] POST /organizations/{param}/users/{param}/auto-confirm
+    method  : postOrganizationUserAutoConfirm()
+    auth    : required
+    body    : <var:i>
+
+[24] POST /organizations/{param}/users/public-keys
+    method  : postOrganizationUsersPublicKey()
+    auth    : required
+    body    : <new x(...)>
+
+[25] POST /organizations/{param}/users/confirm
+    method  : postOrganizationUserBulkConfirm()
+    auth    : required
+    body    : <var:t>
+
+[26] PUT /organizations/{param}/users/enable-secrets-manager
+    method  : putOrganizationUserBulkEnableSecretsManager()
+    auth    : required
+    body    : <new x(...)>
+
+[27] PUT /organizations/{param}/users/{param}
+    method  : putOrganizationUser()
+    auth    : required
+    body    : <var:i>
+
+[28] PUT /organizations/{param}/users/{param}/reset-password-enrollment
+    method  : putOrganizationUserResetPasswordEnrollment()
+    auth    : required
+    body    : <var:i>
+
+[29] PUT /organizations/{param}/users/{param}/reset-password
+    method  : putOrganizationUserResetPassword()
+    auth    : required
+    body    : <var:i>
+
+[30] DELETE /organizations/{param}/users/{param}
+    method  : removeOrganizationUser()
+    auth    : required
+
+[31] DELETE /organizations/{param}/users
+    method  : removeManyOrganizationUsers()
+    auth    : required
+
+[32] PUT /organizations/{param}/users/{param}/revoke
+    method  : revokeOrganizationUser()
+    auth    : required
+
+[33] PUT /organizations/{param}/users/revoke
+    method  : revokeManyOrganizationUsers()
+    auth    : required
+    body    : <new x(...)>
+
+[34] PUT /organizations/{param}/users/revoke-self
+    method  : revokeSelf()
+    auth    : required
+
+[35] PUT /organizations/{param}/users/{param}/restore/vnext
+    method  : restoreOrganizationUser()
+    auth    : required
+    body    : <var:i>
+
+[36] PUT /organizations/{param}/users/restore
+    method  : restoreManyOrganizationUsers()
+    auth    : required
+    body    : <var:t>
+
+[37] DELETE /organizations/{param}/users/{param}/delete-account
+    method  : deleteOrganizationUser()
+    auth    : required
+
+[38] DELETE /organizations/{param}/users/delete-account
+    method  : deleteManyOrganizationUsers()
+    auth    : required
+
+[39] GET /hibp/breach?username={param}
+    method  : getHibpBreach()
+    auth    : required
+
+[40] POST /devices/identifier/{param}/web-push-auth
+    method  : putSubscription()
+    body    : <var:i>
+
+[41] GET {param}
+    method  : getAuthRequest()
+    auth    : required
+
+[42] PUT {param}
+    method  : putAuthRequest()
+    auth    : required
+    body    : <var:t>
+
+[43] GET /auth-requests/
+    method  : getAuthRequests()
+    auth    : required
+
+[44] GET /accounts/profile
+    method  : getProfile()
+    auth    : required
+
+[45] GET /accounts/subscription
+    method  : getUserSubscription()
+    auth    : required
+
+[46] PUT /accounts/profile
+    method  : putProfile()
+    auth    : required
+    body    : <var:e>
+
+[47] PUT /accounts/avatar
+    method  : putAvatar()
+    auth    : required
+    body    : <var:e>
+
+[48] POST /accounts/prelogin
+    method  : postPrelogin()
+    auth    : none
+    body    : <var:e>
+
+[49] POST /accounts/set-key-connector-key
+    method  : postSetKeyConnectorKey()
+    auth    : required
+    body    : <var:e>
+
+[50] POST /accounts/security-stamp
+    method  : postSecurityStamp()
+    auth    : required
+    body    : <var:e>
+
+[51] GET /accounts/revision-date
+    method  : getAccountRevisionDate()
+    auth    : required
+
+[52] POST /accounts/password-hint
+    method  : postPasswordHint()
+    auth    : none
+    body    : <var:e>
+
+[53] POST /accounts/premium
+    method  : postPremium()
+    auth    : required
+    body    : <var:e>
+
+[54] POST /accounts/reinstate-premium
+    method  : postReinstatePremium()
+    auth    : required
+
+[55] POST /accounts/storage
+    method  : postAccountStorage()
+    auth    : required
+    body    : <var:e>
+
+[56] POST /accounts/license
+    method  : postAccountLicense()
+    auth    : required
+    body    : <var:e>
+
+[57] POST /accounts/keys
+    method  : postAccountKeys()
+    auth    : required
+    body    : <var:e>
+
+[58] POST /accounts/verify-email
+    method  : postAccountVerifyEmail()
+    auth    : required
+
+[59] POST /accounts/verify-email-token
+    method  : postAccountVerifyEmailToken()
+    auth    : none
+    body    : <var:e>
+
+[60] POST /accounts/delete-recover
+    method  : postAccountRecoverDelete()
+    auth    : none
+    body    : <var:e>
+
+[61] POST /accounts/delete-recover-token
+    method  : postAccountRecoverDeleteToken()
+    auth    : none
+    body    : <var:e>
+
+[62] POST /accounts/kdf
+    method  : postAccountKdf()
+    auth    : required
+    body    : <var:e>
+
+[63] DELETE /accounts/sso/{param}
+    method  : deleteSsoUser()
+    auth    : required
+
+[64] GET /accounts/sso/user-identifier
+    method  : getSsoUserIdentifier()
+    auth    : required
+
+[65] POST /accounts/api-key
+    method  : postUserApiKey()
+    auth    : required
+    body    : <var:t>
+
+[66] POST /accounts/rotate-api-key
+    method  : postUserRotateApiKey()
+    auth    : required
+    body    : <var:t>
+
+[67] POST /accounts/convert-to-key-connector
+    method  : postConvertToKeyConnector()
+    auth    : required
+
+[68] GET /accounts/billing/history
+    method  : getUserBillingHistory()
+    auth    : required
+
+[69] GET /ciphers/{param}
+    method  : getCipher()
+    auth    : required
+
+[70] GET /ciphers/{param}/details
+    method  : getFullCipherDetails()
+    auth    : required
+
+[71] GET /ciphers/{param}/admin
+    method  : getCipherAdmin()
+    auth    : required
+
+[72] GET {param}
+    method  : getCiphersOrganization()
+    auth    : required
+
+[73] POST /ciphers
+    method  : postCipher()
+    auth    : required
+    body    : <var:e>
+
+[74] POST /ciphers/create
+    method  : postCipherCreate()
+    auth    : required
+    body    : <var:e>
+
+[75] POST /ciphers/admin
+    method  : postCipherAdmin()
+    auth    : required
+    body    : <var:e>
+
+[76] PUT /ciphers/{param}
+    method  : putCipher()
+    auth    : required
+    body    : <var:t>
+
+[77] PUT /ciphers/{param}/partial
+    method  : putPartialCipher()
+    auth    : required
+    body    : <var:t>
+
+[78] PUT /ciphers/{param}/admin
+    method  : putCipherAdmin()
+    auth    : required
+    body    : <var:t>
+
+[79] DELETE /ciphers/{param}
+    method  : deleteCipher()
+    auth    : required
+
+[80] DELETE /ciphers/{param}/admin
+    method  : deleteCipherAdmin()
+    auth    : required
+
+[81] DELETE /ciphers
+    method  : deleteManyCiphers()
+    auth    : required
+
+[82] DELETE /ciphers/admin
+    method  : deleteManyCiphersAdmin()
+    auth    : required
+
+[83] PUT /ciphers/move
+    method  : putMoveCiphers()
+    auth    : required
+    body    : <var:e>
+
+[84] PUT /ciphers/{param}/share
+    method  : putShareCipher()
+    auth    : required
+    body    : <var:t>
+
+[85] PUT /ciphers/share
+    method  : putShareCiphers()
+    auth    : required
+    body    : <var:e>
+
+[86] PUT /ciphers/{param}/collections_v2
+    method  : putCipherCollections()
+    auth    : required
+    body    : <var:t>
+
+[87] PUT /ciphers/{param}/collections-admin
+    method  : putCipherCollectionsAdmin()
+    auth    : required
+    body    : <var:t>
+
+[88] POST {param}
+    method  : postPurgeCiphers()
+    auth    : required
+    body    : <var:e>
+
+[89] PUT /ciphers/{param}/delete
+    method  : putDeleteCipher()
+    auth    : required
+
+[90] PUT /ciphers/{param}/delete-admin
+    method  : putDeleteCipherAdmin()
+    auth    : required
+
+[91] PUT /ciphers/delete
+    method  : putDeleteManyCiphers()
+    auth    : required
+    body    : <var:e>
+
+[92] PUT /ciphers/delete-admin
+    method  : putDeleteManyCiphersAdmin()
+    auth    : required
+    body    : <var:e>
+
+[93] PUT /ciphers/{param}/restore
+    method  : putRestoreCipher()
+    auth    : required
+
+[94] PUT /ciphers/{param}/restore-admin
+    method  : putRestoreCipherAdmin()
+    auth    : required
+
+[95] PUT /ciphers/restore
+    method  : putRestoreManyCiphers()
+    auth    : required
+    body    : <var:e>
+
+[96] PUT /ciphers/restore-admin
+    method  : putRestoreManyCiphersAdmin()
+    auth    : required
+    body    : <var:e>
+
+[97] GET {param}
+    method  : getAttachmentData()
+    auth    : required
+
+[98] GET {param}
+    method  : getAttachmentDataAdmin()
+    auth    : required
+
+[99] POST /ciphers/{param}/attachment/v2
+    method  : postCipherAttachment()
+    auth    : required
+    body    : <var:t>
+
+[100] DELETE /ciphers/{param}/attachment/{param}
+    method  : deleteCipherAttachment()
+    auth    : required
+
+[101] DELETE /ciphers/{param}/attachment/{param}/admin
+    method  : deleteCipherAttachmentAdmin()
+    auth    : required
+
+[102] POST /ciphers/{param}/attachment/{param}/share?organizationId={param}
+    method  : postShareCipherAttachment()
+    auth    : required
+    body    : <var:i>
+
+[103] GET /ciphers/{param}/attachment/{param}/renew
+    method  : renewAttachmentUploadUrl()
+    auth    : required
+
+[104] POST /ciphers/{param}/attachment/{param}
+    method  : postAttachmentFile()
+    auth    : required
+    body    : <var:i>
+
+[105] GET /organizations/{param}/collections/{param}/details
+    method  : getCollectionAccessDetails()
+    auth    : required
+
+[106] GET /collections
+    method  : getUserCollections()
+    auth    : required
+
+[107] GET /organizations/{param}/collections
+    method  : getCollections()
+    auth    : required
+
+[108] GET /organizations/{param}/collections/details
+    method  : getManyCollectionsWithAccessDetails()
+    auth    : required
+
+[109] GET /organizations/{param}/collections/{param}/users
+    method  : getCollectionUsers()
+    auth    : required
+
+[110] POST /organizations/{param}/collections
+    method  : postCollection()
+    auth    : required
+    body    : <var:t>
+
+[111] PUT /organizations/{param}/collections/{param}
+    method  : putCollection()
+    auth    : required
+    body    : <var:i>
+
+[112] DELETE /organizations/{param}/collections/{param}
+    method  : deleteCollection()
+    auth    : required
+
+[113] DELETE /organizations/{param}/collections
+    method  : deleteManyCollections()
+    auth    : required
+
+[114] GET /organizations/{param}/groups/{param}/users
+    method  : getGroupUsers()
+    auth    : required
+
+[115] DELETE /organizations/{param}/groups/{param}/user/{param}
+    method  : deleteGroupUser()
+    auth    : required
+
+[116] GET /plans
+    method  : getPlans()
+    auth    : none
+
+[117] GET /settings/domains
+    method  : getSettingsDomains()
+    auth    : required
+
+[118] PUT /settings/domains
+    method  : putSettingsDomains()
+    auth    : required
+    body    : <var:e>
+
+[119] GET {param}
+    method  : getSync()
+    auth    : required
+
+[120] GET /organizations/connections/enabled
+    method  : getCloudCommunicationsEnabled()
+    auth    : required
+
+[121] GET /organizations/connections/{param}/{param}
+    method  : getOrganizationConnection()
+    auth    : required
+
+[122] POST /organizations/connections/
+    method  : createOrganizationConnection()
+    auth    : required
+    body    : <var:e>
+
+[123] PUT /organizations/connections/{param}
+    method  : updateOrganizationConnection()
+    auth    : required
+    body    : <var:e>
+
+[124] DELETE /organizations/connections/{param}
+    method  : deleteOrganizationConnection()
+    auth    : required
+
+[125] GET /providers/{param}/users
+    method  : getProviderUsers()
+    auth    : required
+
+[126] GET /providers/{param}/users/{param}
+    method  : getProviderUser()
+    auth    : required
+
+[127] POST /providers/{param}/users/invite
+    method  : postProviderUserInvite()
+    auth    : required
+    body    : <var:t>
+
+[128] POST /providers/{param}/users/{param}/reinvite
+    method  : postProviderUserReinvite()
+    auth    : required
+
+[129] POST /providers/{param}/users/reinvite
+    method  : postManyProviderUserReinvite()
+    auth    : required
+    body    : <var:t>
+
+[130] POST /providers/{param}/users/confirm
+    method  : postProviderUserBulkConfirm()
+    auth    : required
+    body    : <var:t>
+
+[131] DELETE /providers/{param}/users
+    method  : deleteManyProviderUsers()
+    auth    : required
+
+[132] POST /providers/{param}/users/{param}/accept
+    method  : postProviderUserAccept()
+    auth    : required
+    body    : <var:i>
+
+[133] POST /providers/{param}/users/{param}/confirm
+    method  : postProviderUserConfirm()
+    auth    : required
+    body    : <var:i>
+
+[134] POST /providers/{param}/users/public-keys
+    method  : postProviderUsersPublicKey()
+    auth    : required
+    body    : <var:t>
+
+[135] PUT /providers/{param}/users/{param}
+    method  : putProviderUser()
+    auth    : required
+    body    : <var:i>
+
+[136] DELETE /providers/{param}/users/{param}
+    method  : deleteProviderUser()
+    auth    : required
+
+[137] GET /providers/{param}/organizations
+    method  : getProviderClients()
+    auth    : required
+
+[138] POST /providers/{param}/organizations/add
+    method  : postProviderAddOrganization()
+    auth    : required
+    body    : <var:t>
+
+[139] POST /providers/{param}/organizations
+    method  : postProviderCreateOrganization()
+    auth    : required
+    body    : <var:t>
+
+[140] DELETE /providers/{param}/organizations/{param}
+    method  : deleteProviderOrganization()
+    auth    : required
+
+[141] GET {param}
+    method  : getEvents()
+    auth    : required
+
+[142] GET {param}
+    method  : getEventsCipher()
+    auth    : required
+
+[143] GET {param}
+    method  : getEventsSecret()
+    auth    : required
+
+[144] GET {param}
+    method  : getEventsServiceAccount()
+    auth    : required
+
+[145] GET {param}
+    method  : getEventsProject()
+    auth    : required
+
+[146] GET {param}
+    method  : getEventsOrganization()
+    auth    : required
+
+[147] GET {param}
+    method  : getEventsOrganizationUser()
+    auth    : required
+
+[148] GET {param}
+    method  : getEventsProvider()
+    auth    : required
+
+[149] GET {param}
+    method  : getEventsProviderUser()
+    auth    : required
+
+[150] GET /users/{param}/public-key
+    method  : getUserPublicKey()
+    auth    : required
+
+[151] POST /bitpay-invoice
+    method  : postBitPayInvoice()
+    auth    : required
+    body    : <var:e>
+
+[152] POST /setup-payment
+    method  : postSetupPayment()
+    auth    : required
+
+[153] POST /organization/sponsorship/this.platformUtilsService.isSelfHost() ?{param}/families-for-enterprise
+    method  : postCreateSponsorship()
+    auth    : required
+    body    : <var:t>
+
+[154] GET /organization/sponsorship/{param}/sync-status
+    method  : getSponsorshipSyncStatus()
+    auth    : required
+
+[155] DELETE /organization/sponsorship/sponsored/{param}
+    method  : deleteRemoveSponsorship()
+    auth    : required
+
+[156] POST /organization/sponsorship/validate-token?sponsorshipToken={param}
+    method  : postPreValidateSponsorshipToken()
+    auth    : required
+
+[157] POST /organization/sponsorship/redeem?sponsorshipToken={param}
+    method  : postRedeemSponsorship()
+    auth    : required
+    body    : <var:t>
+
+[158] GET /ciphers/organization-details/assigned?organizationId={param}
+    method  : getManyFromApiForOrganization()
+    auth    : required
+
+[159] POST /ciphers/bulk-collections
+    method  : bulkUpdateCollectionsWithServer()
+    auth    : required
+    body    : <var:a>
+
+[160] DELETE /folders/all
+    method  : deleteAll()
+    auth    : required
+
+[161] GET /folders/{param}
+    method  : get()
+    auth    : required
+
+[162] POST /folders
+    method  : postFolder()
+    auth    : required
+    body    : <var:e>
+
+[163] PUT /folders/{param}
+    method  : putFolder()
+    auth    : required
+    body    : <var:t>
+
+[164] DELETE /folders/{param}
+    method  : deleteFolder()
+    auth    : required
+
+[165] DELETE /accounts
+    method  : deleteAccount()
+    auth    : required
+
+[166] POST /accounts/register/send-verification-email
+    method  : registerSendVerificationEmail()
+    auth    : none
+    body    : <var:e>
+
+[167] POST /accounts/register/verification-email-clicked
+    method  : registerVerificationEmailClicked()
+    auth    : none
+    body    : <var:e>
+
+[168] POST /accounts/register/finish
+    method  : registerFinish()
+    auth    : none
+    body    : <var:e>
+
+[169] POST /accounts/verify-devices
+    method  : setVerifyDevices()
+    auth    : required
+    body    : <var:e>
+
+[170] GET /sends/{param}
+    method  : getSend()
+    auth    : required
+
+[171] POST /sends/access/{param}
+    method  : postSendAccess()
+    auth    : none
+    body    : <var:t>
+
+[172] POST /sends/access
+    method  : postSendAccessV2()
+    auth    : none
+
+[173] POST /sends/{param}/access/file/{param}
+    method  : getSendFileDownloadData()
+    auth    : none
+    body    : <var:t>
+
+[174] POST /sends/access/file/{param}
+    method  : getSendFileDownloadDataV2()
+    auth    : none
+
+[175] GET /sends
+    method  : getSends()
+    auth    : required
+
+[176] POST /sends
+    method  : postSend()
+    auth    : required
+    body    : <var:e>
+
+[177] POST /sends/file/v2
+    method  : postFileTypeSend()
+    auth    : required
+    body    : <var:e>
+
+[178] GET /sends/{param}/file/{param}
+    method  : renewSendFileUploadUrl()
+    auth    : required
+
+[179] POST /sends/{param}/file/{param}
+    method  : postSendFile()
+    auth    : required
+    body    : <var:i>
+
+[180] PUT /sends/{param}
+    method  : putSend()
+    auth    : required
+    body    : <var:t>
+
+[181] PUT /sends/{param}/remove-password
+    method  : putSendRemovePassword()
+    auth    : required
+
+[182] DELETE /sends/{param}
+    method  : deleteSend()
+    auth    : required
+
+[183] GET /users/{param}/keys
+    method  : getUserPublicKeys()
+    auth    : required
+
+[184] GET /organizations/{param}/policies/{param}
+    method  : getPolicy()
+    auth    : required
+
+[185] GET /organizations/{param}/policies
+    method  : getPolicies()
+    auth    : required
+
+[186] GET /organizations/{param}/policies/token?token={param}&email={param}&organizationUserId={param}
+    method  : getPoliciesByToken()
+    auth    : none
+
+[187] GET /organizations/{param}/policies/master-password
+    method  : getMasterPasswordPolicyResponseForOrgUser()
+    auth    : required
+
+[188] PUT /organizations/{param}/policies/{param}
+    method  : putPolicy()
+    auth    : required
+    body    : <var:i>
+
+[189] PUT /organizations/{param}/policies/{param}/vnext
+    method  : putPolicyVNext()
+    auth    : required
+    body    : <var:i>
+
+[190] POST /accounts/verify-otp
+    method  : postAccountVerifyOTP()
+    auth    : required
+    body    : <var:e>
+
+[191] POST /accounts/request-otp
+    method  : postAccountRequestOTP()
+    auth    : required
+
+[192] POST /accounts/verify-password
+    method  : postAccountVerifyPassword()
+    auth    : required
+    body    : <var:e>
+
+[193] GET /organizations/{param}
+    method  : get()
+    auth    : required
+
+[194] GET /organizations/{param}/billing
+    method  : getBilling()
+    auth    : required
+
+[195] GET /organizations/{param}/billing/history
+    method  : getBillingHistory()
+    auth    : required
+
+[196] GET /organizations/{param}/subscription
+    method  : getSubscription()
+    auth    : required
+
+[197] GET /organizations/{param}/license?installationId={param}
+    method  : getLicense()
+    auth    : required
+
+[198] GET /organizations/{param}/auto-enroll-status
+    method  : getAutoEnrollStatus()
+    auth    : required
+
+[199] POST /organizations
+    method  : create()
+    auth    : required
+    body    : { get, parent, providers, name, positionStrategy, publicKey, scrollStrategy, width, height, authorization, container, paymentOptionPriority, paypal, hasBackdrop }
+
+[200] POST /organizations/create-without-payment
+    method  : createWithoutPayment()
+    auth    : required
+    body    : <var:e>
+
+[201] POST /organizations/licenses/self-hosted
+    method  : createLicense()
+    auth    : required
+    body    : <var:e>
+
+[202] PUT /organizations/{param}
+    method  : save()
+    auth    : required
+    body    : <var:t>
+
+[203] POST /organizations/{param}/upgrade
+    method  : upgrade()
+    auth    : required
+    body    : <var:t>
+
+[204] POST /organizations/{param}/subscription
+    method  : updatePasswordManagerSeats()
+    auth    : required
+    body    : <var:t>
+
+[205] POST /organizations/{param}/sm-subscription
+    method  : updateSecretsManagerSubscription()
+    auth    : required
+    body    : <var:t>
+
+[206] POST /organizations/{param}/seat
+    method  : updateSeats()
+    auth    : required
+    body    : <var:t>
+
+[207] POST /organizations/{param}/storage
+    method  : updateStorage()
+    auth    : required
+    body    : <var:t>
+
+[208] POST /organizations/{param}/reinstate
+    method  : reinstate()
+    auth    : required
+
+[209] POST /organizations/{param}/leave
+    method  : leave()
+    auth    : required
+
+[210] DELETE /organizations/{param}
+    method  : delete()
+    auth    : required
+
+[211] POST /organizations/{param}/delete-recover-token
+    method  : deleteUsingToken()
+    auth    : none
+    body    : <var:t>
+
+[212] POST /organizations/licenses/self-hosted/{param}
+    method  : updateLicense()
+    auth    : required
+    body    : <var:t>
+
+[213] POST /organizations/{param}/import
+    method  : importDirectory()
+    auth    : required
+    body    : <var:t>
+
+[214] POST /organizations/{param}/api-key
+    method  : getOrCreateApiKey()
+    auth    : required
+    body    : <var:t>
+
+[215] GET {param}
+    method  : getApiKeyInformation()
+    auth    : required
+
+[216] POST /organizations/{param}/rotate-api-key
+    method  : rotateApiKey()
+    auth    : required
+    body    : <var:t>
+
+[217] GET /organizations/{param}/keys
+    method  : getKeys()
+    auth    : required
+
+[218] POST /organizations/{param}/keys
+    method  : updateKeys()
+    auth    : required
+    body    : <var:t>
+
+[219] GET /organizations/{param}/sso
+    method  : getSso()
+    auth    : required
+
+[220] POST /organizations/{param}/sso
+    method  : updateSso()
+    auth    : required
+    body    : <var:t>
+
+[221] POST /organizations/licenses/self-hosted/{param}/sync/
+    method  : selfHostedSyncLicense()
+    auth    : required
+
+[222] POST /organizations/{param}/subscribe-secrets-manager
+    method  : subscribeToSecretsManager()
+    auth    : required
+    body    : <var:t>
+
+[223] PUT /organizations/{param}/collection-management
+    method  : updateCollectionManagement()
+    auth    : required
+    body    : <var:t>
+
+[224] GET /organization/sponsorship/this.platformUtilsService.isSelfHost() ?{param}/sponsored
+    method  : getOrganizationSponsorship()
+    auth    : required
+
+[225] POST {param}
+    method  : postResendSponsorshipOffer()
+    auth    : required
+
+[226] DELETE /organization/sponsorship/{param}{param}
+    method  : deleteRevokeSponsorship()
+    auth    : required
+
+[227] DELETE /organization/sponsorship/{param}{param}/{param}/revoke
+    method  : deleteAdminInitiatedRevokeSponsorship()
+    auth    : required
+
+[228] GET /organizations/{param}/billing/invoices{param}
+    method  : getBillingInvoices()
+    auth    : required
+
+[229] GET /organizations/{param}/billing/transactions{param}
+    method  : getBillingTransactions()
+    auth    : required
+
+[230] POST /organizations/{param}/billing/setup-business-unit
+    method  : setupBusinessUnit()
+    auth    : required
+    body    : <var:t>
+
+[231] POST /organizations/{param}/billing/change-frequency
+    method  : changeSubscriptionFrequency()
+    auth    : required
+    body    : <var:t>
+
+[232] GET /accounts/billing/invoices{param}
+    method  : getBillingInvoices()
+    auth    : required
+
+[233] GET /accounts/billing/transactions{param}
+    method  : getBillingTransactions()
+    auth    : required
+
+[234] GET /config
+    method  : get()
+    auth    : none
+
+[235] GET /config
+    method  : get()
+
+[236] GET /organizations/{param}/domain
+    method  : getAllByOrgId()
+    auth    : required
+
+[237] GET /organizations/{param}/domain/{param}
+    method  : getByOrgIdAndOrgDomainId()
+    auth    : required
+
+[238] POST /organizations/{param}/domain
+    method  : post()
+    auth    : required
+    body    : <var:t>
+
+[239] POST /organizations/{param}/domain/{param}/verify
+    method  : verify()
+    auth    : required
+
+[240] DELETE /organizations/{param}/domain/{param}
+    method  : delete()
+    auth    : required
+
+[241] POST /organizations/domain/sso/details
+    method  : getClaimedOrgDomainByEmail()
+    auth    : none
+    body    : <new le(...)>
+
+[242] POST /organizations/domain/sso/verified
+    method  : getVerifiedOrgDomainsByEmail()
+    auth    : none
+    body    : <new le(...)>
+
+[243] GET /devices/knowndevice
+    method  : getKnownDevice()
+    auth    : none
+
+[244] GET /devices/identifier/{param}
+    method  : getDeviceByIdentifier()
+    auth    : required
+
+[245] GET /devices
+    method  : getDevices()
+    auth    : required
+
+[246] PUT /devices/{param}/keys
+    method  : updateTrustedDeviceKeys()
+    auth    : required
+    body    : <var:r>
+
+[247] POST /devices/update-trust
+    method  : updateTrust()
+    auth    : required
+    body    : <var:e>
+
+[248] POST /devices/{param}/retrieve-keys
+    method  : getDeviceKeys()
+    auth    : required
+
+[249] POST /devices/lost-trust
+    method  : postDeviceTrustLoss()
+    auth    : required
+
+[250] POST /devices/{param}/deactivate
+    method  : deactivateDevice()
+    auth    : required
+
+[251] POST /devices/untrust
+    method  : untrustDevices()
+    auth    : required
+    body    : <new Yt(...)>
+
+[252] POST /accounts/kdf
+    method  : updateUserKdfParams()
+    auth    : required
+    body    : <var:e>
+
+[253] GET /accounts/webauthn/assertion-options
+    method  : getCredentialAssertionOptions()
+    auth    : none
+
+[254] POST /organizations/{param}/cancel
+    method  : cancelOrganizationSubscription()
+    auth    : required
+    body    : <var:t>
+
+[255] POST /accounts/cancel
+    method  : cancelPremiumUserSubscription()
+    auth    : required
+    body    : <var:e>
+
+[256] GET /organizations/{param}/billing/vnext/metadata
+    method  : getOrganizationBillingMetadata()
+    auth    : required
+
+[257] GET /organizations/{param}/billing/vnext/self-host/metadata
+    method  : getOrganizationBillingMetadataSelfHost()
+    auth    : required
+
+[258] GET /plans
+    method  : getPlans()
+    auth    : required
+
+[259] GET /plans/premium
+    method  : getPremiumPlan()
+    auth    : required
+
+[260] GET /providers/{param}/billing/invoices/{param}
+    method  : getProviderClientInvoiceReport()
+    auth    : required
+
+[261] GET /providers/{param}/billing/invoices
+    method  : getProviderInvoices()
+    auth    : required
+
+[262] GET /providers/{param}/billing/subscription
+    method  : getProviderSubscription()
+    auth    : required
+
+[263] POST /organizations/{param}/billing/restart-subscription
+    method  : restartSubscription()
+    auth    : required
+    body    : { type, data }
+
+[264] POST /providers/{param}/setup
+    method  : postProviderSetup()
+    auth    : required
+    body    : <var:t>
+
+[265] GET /providers/{param}
+    method  : getProvider()
+    auth    : required
+
+[266] PUT /providers/{param}
+    method  : putProvider()
+    auth    : required
+    body    : <var:t>
+
+[267] POST /providers/{param}/delete-recover-token
+    method  : providerRecoverDeleteToken()
+    auth    : none
+    body    : <var:t>
+
+[268] DELETE /providers/{param}
+    method  : deleteProvider()
+    auth    : required
+
+[269] GET /providers/{param}/organizations
+    method  : getProviderOrganizations()
+    auth    : required
+
+[270] GET /providers/{param}/clients/addable
+    method  : getProviderAddableOrganizations()
+    auth    : required
+
+[271] POST /providers/{param}/clients/existing
+    method  : addOrganizationToProvider()
+    auth    : required
+    body    : <var:t>
+
+[272] PUT /providers/{param}/clients/{param}
+    method  : updateProviderOrganization()
+    auth    : required
+    body    : <var:i>
+
+[273] POST /providers/{param}/clients
+    method  : createProviderOrganization()
+    auth    : required
+    body    : <var:t>
+
+[274] PATCH /notifications/{param}/read
+    method  : markAsRead()
+    auth    : required
+
+[275] DELETE /notifications/{param}/delete
+    method  : markAsDeleted()
+    auth    : required
+
+[276] GET /notifications?pageSize=50
+    method  : fetchNotificationsFromApi()
+    auth    : required
+
+[277] POST /accounts/set-password
+    method  : setPassword()
+    auth    : required
+    body    : <var:e>
+
+[278] POST /accounts/password
+    method  : postPassword()
+    auth    : required
+    body    : <var:e>
+
+[279] PUT /accounts/update-temp-password
+    method  : putUpdateTempPassword()
+    auth    : required
+    body    : <var:e>
+
+[280] PUT /accounts/update-tde-offboarding-password
+    method  : putUpdateTdeOffboardingPassword()
+    auth    : required
+    body    : <var:e>
+
+[281] PUT /ciphers/archive
+    method  : archiveWithServer()
+    auth    : required
+    body    : <var:i>
+
+[282] PUT /ciphers/unarchive
+    method  : unarchiveWithServer()
+    auth    : required
+    body    : <var:i>
+
+[283] GET /accounts/key-connector/confirmation-details/{param}
+    method  : getConfirmationDetails()
+    auth    : required
+
+[284] POST /accounts/email-token
+    method  : requestEmailToken()
+    body    : <var:n>
+
+[285] POST /accounts/email
+    method  : confirmEmailChange()
+    body    : <var:s>
+
+[286] POST /webauthn/attestation-options
+    method  : getCredentialCreateOptions()
+    auth    : required
+    body    : <var:e>
+
+[287] POST /webauthn/assertion-options
+    method  : getCredentialAssertionOptions()
+    auth    : required
+    body    : <var:e>
+
+[288] POST /webauthn
+    method  : saveCredential()
+    auth    : required
+    body    : <var:e>
+
+[289] GET /webauthn
+    method  : getCredentials()
+    auth    : required
+
+[290] POST /webauthn/{param}/delete
+    method  : deleteCredential()
+    auth    : required
+    body    : <var:t>
+
+[291] PUT /webauthn
+    method  : updateCredential()
+    auth    : required
+    body    : <var:e>
+
+[292] GET /two-factor
+    method  : getTwoFactorProviders()
+    auth    : required
+
+[293] GET /organizations/{param}/two-factor
+    method  : getTwoFactorOrganizationProviders()
+    auth    : required
+
+[294] POST /two-factor/get-authenticator
+    method  : getTwoFactorAuthenticator()
+    auth    : required
+    body    : <var:e>
+
+[295] PUT /two-factor/authenticator
+    method  : putTwoFactorAuthenticator()
+    auth    : required
+    body    : <var:e>
+
+[296] DELETE /two-factor/authenticator
+    method  : deleteTwoFactorAuthenticator()
+    auth    : required
+
+[297] POST /two-factor/get-email
+    method  : getTwoFactorEmail()
+    auth    : required
+    body    : <var:e>
+
+[298] POST /two-factor/send-email
+    method  : postTwoFactorEmailSetup()
+    auth    : required
+    body    : <var:e>
+
+[299] POST /two-factor/send-email-login
+    method  : postTwoFactorEmail()
+    auth    : none
+    body    : <var:e>
+
+[300] PUT /two-factor/email
+    method  : putTwoFactorEmail()
+    auth    : required
+    body    : <var:e>
+
+[301] POST /two-factor/get-duo
+    method  : getTwoFactorDuo()
+    auth    : required
+    body    : <var:e>
+
+[302] POST /organizations/{param}/two-factor/get-duo
+    method  : getTwoFactorOrganizationDuo()
+    auth    : required
+    body    : <var:t>
+
+[303] PUT /two-factor/duo
+    method  : putTwoFactorDuo()
+    auth    : required
+    body    : <var:e>
+
+[304] PUT /organizations/{param}/two-factor/duo
+    method  : putTwoFactorOrganizationDuo()
+    auth    : required
+    body    : <var:t>
+
+[305] POST /two-factor/get-yubikey
+    method  : getTwoFactorYubiKey()
+    auth    : required
+    body    : <var:e>
+
+[306] PUT /two-factor/yubikey
+    method  : putTwoFactorYubiKey()
+    auth    : required
+    body    : <var:e>
+
+[307] POST /two-factor/get-webauthn
+    method  : getTwoFactorWebAuthn()
+    auth    : required
+    body    : <var:e>
+
+[308] POST /two-factor/get-webauthn-challenge
+    method  : getTwoFactorWebAuthnChallenge()
+    auth    : required
+    body    : <var:e>
+
+[309] PUT /two-factor/webauthn
+    method  : putTwoFactorWebAuthn()
+    auth    : required
+    body    : <var:i>
+
+[310] DELETE /two-factor/webauthn
+    method  : deleteTwoFactorWebAuthn()
+    auth    : required
+
+[311] POST /two-factor/get-recover
+    method  : getTwoFactorRecover()
+    auth    : required
+    body    : <var:e>
+
+[312] PUT /two-factor/disable
+    method  : putTwoFactorDisable()
+    auth    : required
+    body    : <var:e>
+
+[313] PUT /organizations/{param}/two-factor/disable
+    method  : putTwoFactorOrganizationDisable()
+    auth    : required
+    body    : <var:t>
+
+[314] POST {param}
+    method  : constructor()
+    auth    : required
+
+[315] POST /accounts/resend-new-device-otp
+    method  : resendOTP()
+    auth    : none
+    body    : { email, masterPasswordHash }
+
+[316] POST /reports/password-health-report-applications/
+    method  : saveCriticalApps()
+    auth    : required
+    body    : <var:e>
+
+[317] GET /reports/password-health-report-applications/{param}
+    method  : getCriticalApps()
+    auth    : required
+
+[318] DELETE /reports/password-health-report-application/
+    method  : dropCriticalApp()
+    auth    : required
+
+[319] GET /reports/member-cipher-details/{param}
+    method  : getMemberCipherDetails()
+    auth    : required
+
+[320] GET /reports/organizations/{param}/latest
+    method  : getRiskInsightsReport$()
+    auth    : required
+
+[321] POST /reports/organizations/{param}
+    method  : saveRiskInsightsReport$()
+    auth    : required
+    body    : e.data
+
+[322] GET /reports/organizations/{param}/data/summary?startDate={param}&endDate={param}
+    method  : getRiskInsightsSummary$()
+    auth    : required
+
+[323] PATCH /reports/organizations/{param}/data/summary/{param}
+    method  : updateRiskInsightsSummary$()
+    auth    : required
+    body    : Object.assign(Object.assign({}, i.data), {
+  reportId: e,
+  organizationId: t
+})
+
+[324] GET /reports/organizations/{param}/data/application/{param}
+    method  : getRiskInsightsApplicationData$()
+    auth    : required
+
+[325] PATCH /reports/organizations/{param}/data/application/{param}
+    method  : updateRiskInsightsApplicationData$()
+    auth    : required
+    body    : Object.assign(Object.assign({}, i.data), {
+  id: e,
+  organizationId: t
+})
+
+[326] GET /tasks/{param}/metrics
+    method  : getTaskMetrics()
+    auth    : required
+
+[327] GET /tasks/organization?{param}
+    method  : getAllTasks()
+    auth    : required
+
+[328] GET /tasks/organization?{param}
+    method  : getAllTasks()
+    auth    : required
+
+[329] POST /tasks/{param}/bulk-create
+    method  : bulkCreateTasks()
+    auth    : required
+    body    : { tasks }
+
+[330] GET /emergency-access/trusted
+    method  : getEmergencyAccessTrusted()
+    auth    : required
+
+[331] GET /emergency-access/granted
+    method  : getEmergencyAccessGranted()
+    auth    : required
+
+[332] GET /emergency-access/{param}
+    method  : getEmergencyAccess()
+    auth    : required
+
+[333] GET /emergency-access/{param}/policies
+    method  : getEmergencyGrantorPolicies()
+    auth    : required
+
+[334] PUT /emergency-access/{param}
+    method  : putEmergencyAccess()
+    auth    : required
+    body    : <var:t>
+
+[335] DELETE /emergency-access/{param}
+    method  : deleteEmergencyAccess()
+    auth    : required
+
+[336] POST /emergency-access/invite
+    method  : postEmergencyAccessInvite()
+    auth    : required
+    body    : <var:e>
+
+[337] POST /emergency-access/{param}/reinvite
+    method  : postEmergencyAccessReinvite()
+    auth    : required
+
+[338] POST /emergency-access/{param}/accept
+    method  : postEmergencyAccessAccept()
+    auth    : required
+    body    : <var:t>
+
+[339] POST /emergency-access/{param}/confirm
+    method  : postEmergencyAccessConfirm()
+    auth    : required
+    body    : <var:t>
+
+[340] POST /emergency-access/{param}/initiate
+    method  : postEmergencyAccessInitiate()
+    auth    : required
+
+[341] POST /emergency-access/{param}/approve
+    method  : postEmergencyAccessApprove()
+    auth    : required
+
+[342] POST /emergency-access/{param}/reject
+    method  : postEmergencyAccessReject()
+    auth    : required
+
+[343] POST /emergency-access/{param}/takeover
+    method  : postEmergencyAccessTakeover()
+    auth    : required
+
+[344] POST /emergency-access/{param}/password
+    method  : postEmergencyAccessPassword()
+    auth    : required
+    body    : <var:t>
+
+[345] POST /emergency-access/{param}/view
+    method  : postEmergencyAccessView()
+    auth    : required
+
+[346] POST {param}
+    method  : value()
+    auth    : required
+    body    : <var:t>
+
+[347] GET {param}
+    method  : constructor()
+    auth    : required
+
+[348] GET {param}
+    method  : constructor()
+    auth    : required
+
+[349] GET {param}
+    method  : constructor()
+    auth    : required
+
+[350] POST {param}
+    method  : constructor()
+    auth    : required
+    body    : { paymentMethod, billingAddress }
+
+[351] PUT {param}
+    method  : constructor()
+    auth    : required
+    body    : <var:t>
+
+[352] PUT {param}
+    method  : constructor()
+    auth    : required
+    body    : <var:e>
+
+[353] POST {param}
+    method  : constructor()
+    auth    : required
+    body    : { descriptorCode }
+
+[354] GET /organizations/{param}/export
+    method  : getOrganizationExport()
+    auth    : required
+
+[355] POST /ciphers/import
+    method  : postImportCiphers()
+    auth    : required
+    body    : <var:e>
+
+[356] POST /ciphers/import-organization?organizationId={param}
+    method  : postImportOrganizationCiphers()
+    auth    : required
+    body    : <var:t>
+
+[357] PATCH /tasks/{param}/complete
+    method  : markAsComplete()
+    auth    : required
+
+[358] GET /tasks
+    method  : fetchTasksFromApi()
+    auth    : required
+
+[359] GET /organizations/{param}/groups/{param}/details
+    method  : get()
+    auth    : required
+
+[360] GET /organizations/{param}/groups
+    method  : getAll()
+    auth    : required
+
+[361] GET /organizations/{param}/groups/details
+    method  : getAllDetails()
+    auth    : required
+
+[362] DELETE /organizations/{param}/groups/{param}
+    method  : delete()
+    auth    : required
+
+[363] DELETE /organizations/{param}/groups
+    method  : deleteMany()
+    auth    : required
+
+[364] POST /organizations/{param}/groups
+    method  : postGroup()
+    auth    : required
+    body    : <var:t>
+
+[365] PUT /organizations/{param}/groups/{param}
+    method  : putGroup()
+    auth    : required
+    body    : <var:i>
+
+[366] GET /auth-requests/pending
+    method  : getPendingAuthRequests()
+    auth    : required
+
+[367] GET {param}
+    method  : getAuthRequest()
+    auth    : required
+
+[368] GET {param}
+    method  : getAuthResponse()
+    auth    : none
+
+[369] POST /auth-requests/admin-request
+    method  : postAdminAuthRequest()
+    auth    : required
+    body    : <var:e>
+
+[370] POST /auth-requests/
+    method  : postAuthRequest()
+    auth    : none
+    body    : <var:e>
+
+[371] GET {param}
+    method  : constructor()
+    auth    : required
+
+[372] GET {param}
+    method  : constructor()
+    auth    : required
+
+[373] POST {param}
+    method  : constructor()
+    auth    : required
+    body    : <var:n>
+
+[374] POST {param}
+    method  : constructor()
+    auth    : required
+
+[375] PUT {param}
+    method  : constructor()
+    auth    : required
+    body    : { additionalStorageGb }
+
+[376] POST {param}
+    method  : constructor()
+    auth    : required
+    body    : { organizationName, key, collectionName, publicKey, encryptedPrivateKey, targetProductTierType, cadence, billingAddress }
+
+[377] GET editedItem
+    method  : fetchWithTimeout()
+
+[378] GET editedItem
+    method  : fetchWithTimeout()
+
+[379] GET Ji(e)
+    method  : Kt()
+
+[380] GET new Request(r.url, {
+  cache: "no-store"
+})
+    method  : constructor()
+
+[381] GET editedItem
+    method  : nativeFetch()
+
+[382] GET Unknown Error
+    method  : constructor()
+
+[383] GET new Request("https://api.2fa.directory/v3/totp.json")
+    method  : load2fa()
+
+[384] GET LastPassPrivateKey<
+    method  : get()
+
+[385] GET >LastPassPrivateKey
+    method  : post()
+
+[386] GET new Request(i, {
+  cache: "no-store"
+})
+    method  : downloadAttachment()
+
+[387] GET new Request(i, {
+  cache: "no-store"
+})
+    method  : constructor()
+
+[388] GET s.p#.module.wasm

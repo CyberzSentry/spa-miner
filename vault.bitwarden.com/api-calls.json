@@ -1,0 +1,2889 @@
+[
+  {
+    "method": "POST",
+    "url": "/accounts/key-management/rotate-user-account-keys",
+    "service_method": "postUserKeyUpdate",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 28
+  },
+  {
+    "method": "POST",
+    "url": "/accounts/key-management/regenerate-keys",
+    "service_method": "regenerateUserAsymmetricKeys",
+    "auth": "required",
+    "body": "<var:i>",
+    "line": 28
+  },
+  {
+    "method": "GET",
+    "url": "/organizations/{param}/billing/vnext/warnings",
+    "service_method": "constructor",
+    "auth": "required",
+    "line": 58
+  },
+  {
+    "method": "POST",
+    "url": "/billing/preview-invoice/organizations/subscriptions/purchase",
+    "service_method": "constructor",
+    "auth": "required",
+    "body": "{ purchase, billingAddress }",
+    "line": 58
+  },
+  {
+    "method": "POST",
+    "url": "/billing/preview-invoice/organizations/{param}/subscription/plan-change",
+    "service_method": "constructor",
+    "auth": "required",
+    "body": "{ plan, billingAddress }",
+    "line": 58
+  },
+  {
+    "method": "POST",
+    "url": "/billing/preview-invoice/organizations/{param}/subscription/update",
+    "service_method": "constructor",
+    "auth": "required",
+    "body": "{ update }",
+    "line": 58
+  },
+  {
+    "method": "POST",
+    "url": "/billing/preview-invoice/premium/subscriptions/purchase",
+    "service_method": "constructor",
+    "auth": "required",
+    "body": "{ additionalStorage, billingAddress }",
+    "line": 58
+  },
+  {
+    "method": "POST",
+    "url": "/billing/preview-invoice/premium/subscriptions/upgrade",
+    "service_method": "constructor",
+    "auth": "required",
+    "body": "{ targetProductTierType, billingAddress }",
+    "line": 58
+  },
+  {
+    "method": "POST",
+    "url": "/request-access/request-sm-access",
+    "service_method": "requestSMAccessFromAdmins",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 216
+  },
+  {
+    "method": "GET",
+    "url": "/providers/{param}/billing/vnext/warnings",
+    "service_method": "constructor",
+    "auth": "required",
+    "line": 1301
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/{param}/collections/bulk-access",
+    "service_method": "bulkAssignAccess",
+    "auth": "required",
+    "body": "<var:r>",
+    "line": 1313
+  },
+  {
+    "method": "GET",
+    "url": "/organizations/{param}/users/{param}?{param}",
+    "service_method": "getOrganizationUser",
+    "auth": "required",
+    "line": 1313
+  },
+  {
+    "method": "GET",
+    "url": "/organizations/{param}/users?{param}",
+    "service_method": "getAllUsers",
+    "auth": "required",
+    "line": 1313
+  },
+  {
+    "method": "GET",
+    "url": "/organizations/{param}/users/mini-details",
+    "service_method": "getAllMiniUserDetails",
+    "auth": "required",
+    "line": 1313
+  },
+  {
+    "method": "GET",
+    "url": "/organizations/{param}/users/{param}/reset-password-details",
+    "service_method": "getOrganizationUserResetPasswordDetails",
+    "auth": "required",
+    "line": 1313
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/{param}/users/account-recovery-details",
+    "service_method": "getManyOrganizationUserAccountRecoveryDetails",
+    "auth": "required",
+    "body": "<new x(...)>",
+    "line": 1313
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/{param}/users/invite",
+    "service_method": "postOrganizationUserInvite",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1313
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/{param}/users/{param}/reinvite",
+    "service_method": "postOrganizationUserReinvite",
+    "auth": "required",
+    "line": 1313
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/{param}/users/reinvite",
+    "service_method": "postManyOrganizationUserReinvite",
+    "auth": "required",
+    "body": "<new x(...)>",
+    "line": 1313
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/{param}/users/{param}/accept-init",
+    "service_method": "postOrganizationUserAcceptInit",
+    "auth": "required",
+    "body": "<var:i>",
+    "line": 1313
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/{param}/users/{param}/accept",
+    "service_method": "postOrganizationUserAccept",
+    "auth": "required",
+    "body": "<var:i>",
+    "line": 1313
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/{param}/users/{param}/confirm",
+    "service_method": "postOrganizationUserConfirm",
+    "auth": "required",
+    "body": "<var:i>",
+    "line": 1313
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/{param}/users/{param}/auto-confirm",
+    "service_method": "postOrganizationUserAutoConfirm",
+    "auth": "required",
+    "body": "<var:i>",
+    "line": 1313
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/{param}/users/public-keys",
+    "service_method": "postOrganizationUsersPublicKey",
+    "auth": "required",
+    "body": "<new x(...)>",
+    "line": 1313
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/{param}/users/confirm",
+    "service_method": "postOrganizationUserBulkConfirm",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1313
+  },
+  {
+    "method": "PUT",
+    "url": "/organizations/{param}/users/enable-secrets-manager",
+    "service_method": "putOrganizationUserBulkEnableSecretsManager",
+    "auth": "required",
+    "body": "<new x(...)>",
+    "line": 1313
+  },
+  {
+    "method": "PUT",
+    "url": "/organizations/{param}/users/{param}",
+    "service_method": "putOrganizationUser",
+    "auth": "required",
+    "body": "<var:i>",
+    "line": 1313
+  },
+  {
+    "method": "PUT",
+    "url": "/organizations/{param}/users/{param}/reset-password-enrollment",
+    "service_method": "putOrganizationUserResetPasswordEnrollment",
+    "auth": "required",
+    "body": "<var:i>",
+    "line": 1313
+  },
+  {
+    "method": "PUT",
+    "url": "/organizations/{param}/users/{param}/reset-password",
+    "service_method": "putOrganizationUserResetPassword",
+    "auth": "required",
+    "body": "<var:i>",
+    "line": 1313
+  },
+  {
+    "method": "DELETE",
+    "url": "/organizations/{param}/users/{param}",
+    "service_method": "removeOrganizationUser",
+    "auth": "required",
+    "line": 1313
+  },
+  {
+    "method": "DELETE",
+    "url": "/organizations/{param}/users",
+    "service_method": "removeManyOrganizationUsers",
+    "auth": "required",
+    "line": 1313
+  },
+  {
+    "method": "PUT",
+    "url": "/organizations/{param}/users/{param}/revoke",
+    "service_method": "revokeOrganizationUser",
+    "auth": "required",
+    "line": 1313
+  },
+  {
+    "method": "PUT",
+    "url": "/organizations/{param}/users/revoke",
+    "service_method": "revokeManyOrganizationUsers",
+    "auth": "required",
+    "body": "<new x(...)>",
+    "line": 1313
+  },
+  {
+    "method": "PUT",
+    "url": "/organizations/{param}/users/revoke-self",
+    "service_method": "revokeSelf",
+    "auth": "required",
+    "line": 1313
+  },
+  {
+    "method": "PUT",
+    "url": "/organizations/{param}/users/{param}/restore/vnext",
+    "service_method": "restoreOrganizationUser",
+    "auth": "required",
+    "body": "<var:i>",
+    "line": 1313
+  },
+  {
+    "method": "PUT",
+    "url": "/organizations/{param}/users/restore",
+    "service_method": "restoreManyOrganizationUsers",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1313
+  },
+  {
+    "method": "DELETE",
+    "url": "/organizations/{param}/users/{param}/delete-account",
+    "service_method": "deleteOrganizationUser",
+    "auth": "required",
+    "line": 1313
+  },
+  {
+    "method": "DELETE",
+    "url": "/organizations/{param}/users/delete-account",
+    "service_method": "deleteManyOrganizationUsers",
+    "auth": "required",
+    "line": 1313
+  },
+  {
+    "method": "GET",
+    "url": "/hibp/breach?username={param}",
+    "service_method": "getHibpBreach",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/devices/identifier/{param}/web-push-auth",
+    "service_method": "putSubscription",
+    "body": "<var:i>",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "{param}",
+    "service_method": "getAuthRequest",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "{param}",
+    "service_method": "putAuthRequest",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/auth-requests/",
+    "service_method": "getAuthRequests",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/accounts/profile",
+    "service_method": "getProfile",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/accounts/subscription",
+    "service_method": "getUserSubscription",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "/accounts/profile",
+    "service_method": "putProfile",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "/accounts/avatar",
+    "service_method": "putAvatar",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/accounts/prelogin",
+    "service_method": "postPrelogin",
+    "auth": "none",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/accounts/set-key-connector-key",
+    "service_method": "postSetKeyConnectorKey",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/accounts/security-stamp",
+    "service_method": "postSecurityStamp",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/accounts/revision-date",
+    "service_method": "getAccountRevisionDate",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/accounts/password-hint",
+    "service_method": "postPasswordHint",
+    "auth": "none",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/accounts/premium",
+    "service_method": "postPremium",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/accounts/reinstate-premium",
+    "service_method": "postReinstatePremium",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/accounts/storage",
+    "service_method": "postAccountStorage",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/accounts/license",
+    "service_method": "postAccountLicense",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/accounts/keys",
+    "service_method": "postAccountKeys",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/accounts/verify-email",
+    "service_method": "postAccountVerifyEmail",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/accounts/verify-email-token",
+    "service_method": "postAccountVerifyEmailToken",
+    "auth": "none",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/accounts/delete-recover",
+    "service_method": "postAccountRecoverDelete",
+    "auth": "none",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/accounts/delete-recover-token",
+    "service_method": "postAccountRecoverDeleteToken",
+    "auth": "none",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/accounts/kdf",
+    "service_method": "postAccountKdf",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "DELETE",
+    "url": "/accounts/sso/{param}",
+    "service_method": "deleteSsoUser",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/accounts/sso/user-identifier",
+    "service_method": "getSsoUserIdentifier",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/accounts/api-key",
+    "service_method": "postUserApiKey",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/accounts/rotate-api-key",
+    "service_method": "postUserRotateApiKey",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/accounts/convert-to-key-connector",
+    "service_method": "postConvertToKeyConnector",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/accounts/billing/history",
+    "service_method": "getUserBillingHistory",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/ciphers/{param}",
+    "service_method": "getCipher",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/ciphers/{param}/details",
+    "service_method": "getFullCipherDetails",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/ciphers/{param}/admin",
+    "service_method": "getCipherAdmin",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "{param}",
+    "service_method": "getCiphersOrganization",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/ciphers",
+    "service_method": "postCipher",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/ciphers/create",
+    "service_method": "postCipherCreate",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/ciphers/admin",
+    "service_method": "postCipherAdmin",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "/ciphers/{param}",
+    "service_method": "putCipher",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "/ciphers/{param}/partial",
+    "service_method": "putPartialCipher",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "/ciphers/{param}/admin",
+    "service_method": "putCipherAdmin",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "DELETE",
+    "url": "/ciphers/{param}",
+    "service_method": "deleteCipher",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "DELETE",
+    "url": "/ciphers/{param}/admin",
+    "service_method": "deleteCipherAdmin",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "DELETE",
+    "url": "/ciphers",
+    "service_method": "deleteManyCiphers",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "DELETE",
+    "url": "/ciphers/admin",
+    "service_method": "deleteManyCiphersAdmin",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "/ciphers/move",
+    "service_method": "putMoveCiphers",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "/ciphers/{param}/share",
+    "service_method": "putShareCipher",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "/ciphers/share",
+    "service_method": "putShareCiphers",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "/ciphers/{param}/collections_v2",
+    "service_method": "putCipherCollections",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "/ciphers/{param}/collections-admin",
+    "service_method": "putCipherCollectionsAdmin",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "{param}",
+    "service_method": "postPurgeCiphers",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "/ciphers/{param}/delete",
+    "service_method": "putDeleteCipher",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "/ciphers/{param}/delete-admin",
+    "service_method": "putDeleteCipherAdmin",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "/ciphers/delete",
+    "service_method": "putDeleteManyCiphers",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "/ciphers/delete-admin",
+    "service_method": "putDeleteManyCiphersAdmin",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "/ciphers/{param}/restore",
+    "service_method": "putRestoreCipher",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "/ciphers/{param}/restore-admin",
+    "service_method": "putRestoreCipherAdmin",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "/ciphers/restore",
+    "service_method": "putRestoreManyCiphers",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "/ciphers/restore-admin",
+    "service_method": "putRestoreManyCiphersAdmin",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "{param}",
+    "service_method": "getAttachmentData",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "{param}",
+    "service_method": "getAttachmentDataAdmin",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/ciphers/{param}/attachment/v2",
+    "service_method": "postCipherAttachment",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "DELETE",
+    "url": "/ciphers/{param}/attachment/{param}",
+    "service_method": "deleteCipherAttachment",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "DELETE",
+    "url": "/ciphers/{param}/attachment/{param}/admin",
+    "service_method": "deleteCipherAttachmentAdmin",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/ciphers/{param}/attachment/{param}/share?organizationId={param}",
+    "service_method": "postShareCipherAttachment",
+    "auth": "required",
+    "body": "<var:i>",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/ciphers/{param}/attachment/{param}/renew",
+    "service_method": "renewAttachmentUploadUrl",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/ciphers/{param}/attachment/{param}",
+    "service_method": "postAttachmentFile",
+    "auth": "required",
+    "body": "<var:i>",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/organizations/{param}/collections/{param}/details",
+    "service_method": "getCollectionAccessDetails",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/collections",
+    "service_method": "getUserCollections",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/organizations/{param}/collections",
+    "service_method": "getCollections",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/organizations/{param}/collections/details",
+    "service_method": "getManyCollectionsWithAccessDetails",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/organizations/{param}/collections/{param}/users",
+    "service_method": "getCollectionUsers",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/{param}/collections",
+    "service_method": "postCollection",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "/organizations/{param}/collections/{param}",
+    "service_method": "putCollection",
+    "auth": "required",
+    "body": "<var:i>",
+    "line": 1346
+  },
+  {
+    "method": "DELETE",
+    "url": "/organizations/{param}/collections/{param}",
+    "service_method": "deleteCollection",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "DELETE",
+    "url": "/organizations/{param}/collections",
+    "service_method": "deleteManyCollections",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/organizations/{param}/groups/{param}/users",
+    "service_method": "getGroupUsers",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "DELETE",
+    "url": "/organizations/{param}/groups/{param}/user/{param}",
+    "service_method": "deleteGroupUser",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/plans",
+    "service_method": "getPlans",
+    "auth": "none",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/settings/domains",
+    "service_method": "getSettingsDomains",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "/settings/domains",
+    "service_method": "putSettingsDomains",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "{param}",
+    "service_method": "getSync",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/organizations/connections/enabled",
+    "service_method": "getCloudCommunicationsEnabled",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/organizations/connections/{param}/{param}",
+    "service_method": "getOrganizationConnection",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/connections/",
+    "service_method": "createOrganizationConnection",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "/organizations/connections/{param}",
+    "service_method": "updateOrganizationConnection",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "DELETE",
+    "url": "/organizations/connections/{param}",
+    "service_method": "deleteOrganizationConnection",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/providers/{param}/users",
+    "service_method": "getProviderUsers",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/providers/{param}/users/{param}",
+    "service_method": "getProviderUser",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/providers/{param}/users/invite",
+    "service_method": "postProviderUserInvite",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/providers/{param}/users/{param}/reinvite",
+    "service_method": "postProviderUserReinvite",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/providers/{param}/users/reinvite",
+    "service_method": "postManyProviderUserReinvite",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/providers/{param}/users/confirm",
+    "service_method": "postProviderUserBulkConfirm",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "DELETE",
+    "url": "/providers/{param}/users",
+    "service_method": "deleteManyProviderUsers",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/providers/{param}/users/{param}/accept",
+    "service_method": "postProviderUserAccept",
+    "auth": "required",
+    "body": "<var:i>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/providers/{param}/users/{param}/confirm",
+    "service_method": "postProviderUserConfirm",
+    "auth": "required",
+    "body": "<var:i>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/providers/{param}/users/public-keys",
+    "service_method": "postProviderUsersPublicKey",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "/providers/{param}/users/{param}",
+    "service_method": "putProviderUser",
+    "auth": "required",
+    "body": "<var:i>",
+    "line": 1346
+  },
+  {
+    "method": "DELETE",
+    "url": "/providers/{param}/users/{param}",
+    "service_method": "deleteProviderUser",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/providers/{param}/organizations",
+    "service_method": "getProviderClients",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/providers/{param}/organizations/add",
+    "service_method": "postProviderAddOrganization",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/providers/{param}/organizations",
+    "service_method": "postProviderCreateOrganization",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "DELETE",
+    "url": "/providers/{param}/organizations/{param}",
+    "service_method": "deleteProviderOrganization",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "{param}",
+    "service_method": "getEvents",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "{param}",
+    "service_method": "getEventsCipher",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "{param}",
+    "service_method": "getEventsSecret",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "{param}",
+    "service_method": "getEventsServiceAccount",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "{param}",
+    "service_method": "getEventsProject",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "{param}",
+    "service_method": "getEventsOrganization",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "{param}",
+    "service_method": "getEventsOrganizationUser",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "{param}",
+    "service_method": "getEventsProvider",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "{param}",
+    "service_method": "getEventsProviderUser",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/users/{param}/public-key",
+    "service_method": "getUserPublicKey",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/bitpay-invoice",
+    "service_method": "postBitPayInvoice",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/setup-payment",
+    "service_method": "postSetupPayment",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/organization/sponsorship/this.platformUtilsService.isSelfHost() ?{param}/families-for-enterprise",
+    "service_method": "postCreateSponsorship",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/organization/sponsorship/{param}/sync-status",
+    "service_method": "getSponsorshipSyncStatus",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "DELETE",
+    "url": "/organization/sponsorship/sponsored/{param}",
+    "service_method": "deleteRemoveSponsorship",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/organization/sponsorship/validate-token?sponsorshipToken={param}",
+    "service_method": "postPreValidateSponsorshipToken",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/organization/sponsorship/redeem?sponsorshipToken={param}",
+    "service_method": "postRedeemSponsorship",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/ciphers/organization-details/assigned?organizationId={param}",
+    "service_method": "getManyFromApiForOrganization",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/ciphers/bulk-collections",
+    "service_method": "bulkUpdateCollectionsWithServer",
+    "auth": "required",
+    "body": "<var:a>",
+    "line": 1346
+  },
+  {
+    "method": "DELETE",
+    "url": "/folders/all",
+    "service_method": "deleteAll",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/folders/{param}",
+    "service_method": "get",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/folders",
+    "service_method": "postFolder",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "/folders/{param}",
+    "service_method": "putFolder",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "DELETE",
+    "url": "/folders/{param}",
+    "service_method": "deleteFolder",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "DELETE",
+    "url": "/accounts",
+    "service_method": "deleteAccount",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/accounts/register/send-verification-email",
+    "service_method": "registerSendVerificationEmail",
+    "auth": "none",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/accounts/register/verification-email-clicked",
+    "service_method": "registerVerificationEmailClicked",
+    "auth": "none",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/accounts/register/finish",
+    "service_method": "registerFinish",
+    "auth": "none",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/accounts/verify-devices",
+    "service_method": "setVerifyDevices",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/sends/{param}",
+    "service_method": "getSend",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/sends/access/{param}",
+    "service_method": "postSendAccess",
+    "auth": "none",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/sends/access",
+    "service_method": "postSendAccessV2",
+    "auth": "none",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/sends/{param}/access/file/{param}",
+    "service_method": "getSendFileDownloadData",
+    "auth": "none",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/sends/access/file/{param}",
+    "service_method": "getSendFileDownloadDataV2",
+    "auth": "none",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/sends",
+    "service_method": "getSends",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/sends",
+    "service_method": "postSend",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/sends/file/v2",
+    "service_method": "postFileTypeSend",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/sends/{param}/file/{param}",
+    "service_method": "renewSendFileUploadUrl",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/sends/{param}/file/{param}",
+    "service_method": "postSendFile",
+    "auth": "required",
+    "body": "<var:i>",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "/sends/{param}",
+    "service_method": "putSend",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "/sends/{param}/remove-password",
+    "service_method": "putSendRemovePassword",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "DELETE",
+    "url": "/sends/{param}",
+    "service_method": "deleteSend",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/users/{param}/keys",
+    "service_method": "getUserPublicKeys",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/organizations/{param}/policies/{param}",
+    "service_method": "getPolicy",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/organizations/{param}/policies",
+    "service_method": "getPolicies",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/organizations/{param}/policies/token?token={param}&email={param}&organizationUserId={param}",
+    "service_method": "getPoliciesByToken",
+    "auth": "none",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/organizations/{param}/policies/master-password",
+    "service_method": "getMasterPasswordPolicyResponseForOrgUser",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "/organizations/{param}/policies/{param}",
+    "service_method": "putPolicy",
+    "auth": "required",
+    "body": "<var:i>",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "/organizations/{param}/policies/{param}/vnext",
+    "service_method": "putPolicyVNext",
+    "auth": "required",
+    "body": "<var:i>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/accounts/verify-otp",
+    "service_method": "postAccountVerifyOTP",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/accounts/request-otp",
+    "service_method": "postAccountRequestOTP",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/accounts/verify-password",
+    "service_method": "postAccountVerifyPassword",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/organizations/{param}",
+    "service_method": "get",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/organizations/{param}/billing",
+    "service_method": "getBilling",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/organizations/{param}/billing/history",
+    "service_method": "getBillingHistory",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/organizations/{param}/subscription",
+    "service_method": "getSubscription",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/organizations/{param}/license?installationId={param}",
+    "service_method": "getLicense",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/organizations/{param}/auto-enroll-status",
+    "service_method": "getAutoEnrollStatus",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/organizations",
+    "service_method": "create",
+    "auth": "required",
+    "body": "{ get, parent, providers, name, positionStrategy, publicKey, scrollStrategy, width, height, authorization, container, paymentOptionPriority, paypal, hasBackdrop }",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/create-without-payment",
+    "service_method": "createWithoutPayment",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/licenses/self-hosted",
+    "service_method": "createLicense",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "/organizations/{param}",
+    "service_method": "save",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/{param}/upgrade",
+    "service_method": "upgrade",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/{param}/subscription",
+    "service_method": "updatePasswordManagerSeats",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/{param}/sm-subscription",
+    "service_method": "updateSecretsManagerSubscription",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/{param}/seat",
+    "service_method": "updateSeats",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/{param}/storage",
+    "service_method": "updateStorage",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/{param}/reinstate",
+    "service_method": "reinstate",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/{param}/leave",
+    "service_method": "leave",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "DELETE",
+    "url": "/organizations/{param}",
+    "service_method": "delete",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/{param}/delete-recover-token",
+    "service_method": "deleteUsingToken",
+    "auth": "none",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/licenses/self-hosted/{param}",
+    "service_method": "updateLicense",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/{param}/import",
+    "service_method": "importDirectory",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/{param}/api-key",
+    "service_method": "getOrCreateApiKey",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "{param}",
+    "service_method": "getApiKeyInformation",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/{param}/rotate-api-key",
+    "service_method": "rotateApiKey",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/organizations/{param}/keys",
+    "service_method": "getKeys",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/{param}/keys",
+    "service_method": "updateKeys",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/organizations/{param}/sso",
+    "service_method": "getSso",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/{param}/sso",
+    "service_method": "updateSso",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/licenses/self-hosted/{param}/sync/",
+    "service_method": "selfHostedSyncLicense",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/{param}/subscribe-secrets-manager",
+    "service_method": "subscribeToSecretsManager",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "/organizations/{param}/collection-management",
+    "service_method": "updateCollectionManagement",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/organization/sponsorship/this.platformUtilsService.isSelfHost() ?{param}/sponsored",
+    "service_method": "getOrganizationSponsorship",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "{param}",
+    "service_method": "postResendSponsorshipOffer",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "DELETE",
+    "url": "/organization/sponsorship/{param}{param}",
+    "service_method": "deleteRevokeSponsorship",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "DELETE",
+    "url": "/organization/sponsorship/{param}{param}/{param}/revoke",
+    "service_method": "deleteAdminInitiatedRevokeSponsorship",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/organizations/{param}/billing/invoices{param}",
+    "service_method": "getBillingInvoices",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/organizations/{param}/billing/transactions{param}",
+    "service_method": "getBillingTransactions",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/{param}/billing/setup-business-unit",
+    "service_method": "setupBusinessUnit",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/{param}/billing/change-frequency",
+    "service_method": "changeSubscriptionFrequency",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/accounts/billing/invoices{param}",
+    "service_method": "getBillingInvoices",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/accounts/billing/transactions{param}",
+    "service_method": "getBillingTransactions",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/config",
+    "service_method": "get",
+    "auth": "none",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/config",
+    "service_method": "get",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/organizations/{param}/domain",
+    "service_method": "getAllByOrgId",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/organizations/{param}/domain/{param}",
+    "service_method": "getByOrgIdAndOrgDomainId",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/{param}/domain",
+    "service_method": "post",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/{param}/domain/{param}/verify",
+    "service_method": "verify",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "DELETE",
+    "url": "/organizations/{param}/domain/{param}",
+    "service_method": "delete",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/domain/sso/details",
+    "service_method": "getClaimedOrgDomainByEmail",
+    "auth": "none",
+    "body": "<new le(...)>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/domain/sso/verified",
+    "service_method": "getVerifiedOrgDomainsByEmail",
+    "auth": "none",
+    "body": "<new le(...)>",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/devices/knowndevice",
+    "service_method": "getKnownDevice",
+    "auth": "none",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/devices/identifier/{param}",
+    "service_method": "getDeviceByIdentifier",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/devices",
+    "service_method": "getDevices",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "/devices/{param}/keys",
+    "service_method": "updateTrustedDeviceKeys",
+    "auth": "required",
+    "body": "<var:r>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/devices/update-trust",
+    "service_method": "updateTrust",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/devices/{param}/retrieve-keys",
+    "service_method": "getDeviceKeys",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/devices/lost-trust",
+    "service_method": "postDeviceTrustLoss",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/devices/{param}/deactivate",
+    "service_method": "deactivateDevice",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/devices/untrust",
+    "service_method": "untrustDevices",
+    "auth": "required",
+    "body": "<new Yt(...)>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/accounts/kdf",
+    "service_method": "updateUserKdfParams",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/accounts/webauthn/assertion-options",
+    "service_method": "getCredentialAssertionOptions",
+    "auth": "none",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/{param}/cancel",
+    "service_method": "cancelOrganizationSubscription",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/accounts/cancel",
+    "service_method": "cancelPremiumUserSubscription",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/organizations/{param}/billing/vnext/metadata",
+    "service_method": "getOrganizationBillingMetadata",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/organizations/{param}/billing/vnext/self-host/metadata",
+    "service_method": "getOrganizationBillingMetadataSelfHost",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/plans",
+    "service_method": "getPlans",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/plans/premium",
+    "service_method": "getPremiumPlan",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/providers/{param}/billing/invoices/{param}",
+    "service_method": "getProviderClientInvoiceReport",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/providers/{param}/billing/invoices",
+    "service_method": "getProviderInvoices",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/providers/{param}/billing/subscription",
+    "service_method": "getProviderSubscription",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/{param}/billing/restart-subscription",
+    "service_method": "restartSubscription",
+    "auth": "required",
+    "body": "{ type, data }",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/providers/{param}/setup",
+    "service_method": "postProviderSetup",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/providers/{param}",
+    "service_method": "getProvider",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "/providers/{param}",
+    "service_method": "putProvider",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/providers/{param}/delete-recover-token",
+    "service_method": "providerRecoverDeleteToken",
+    "auth": "none",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "DELETE",
+    "url": "/providers/{param}",
+    "service_method": "deleteProvider",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/providers/{param}/organizations",
+    "service_method": "getProviderOrganizations",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/providers/{param}/clients/addable",
+    "service_method": "getProviderAddableOrganizations",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/providers/{param}/clients/existing",
+    "service_method": "addOrganizationToProvider",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "/providers/{param}/clients/{param}",
+    "service_method": "updateProviderOrganization",
+    "auth": "required",
+    "body": "<var:i>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/providers/{param}/clients",
+    "service_method": "createProviderOrganization",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "PATCH",
+    "url": "/notifications/{param}/read",
+    "service_method": "markAsRead",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "DELETE",
+    "url": "/notifications/{param}/delete",
+    "service_method": "markAsDeleted",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/notifications?pageSize=50",
+    "service_method": "fetchNotificationsFromApi",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/accounts/set-password",
+    "service_method": "setPassword",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/accounts/password",
+    "service_method": "postPassword",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "/accounts/update-temp-password",
+    "service_method": "putUpdateTempPassword",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "/accounts/update-tde-offboarding-password",
+    "service_method": "putUpdateTdeOffboardingPassword",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "/ciphers/archive",
+    "service_method": "archiveWithServer",
+    "auth": "required",
+    "body": "<var:i>",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "/ciphers/unarchive",
+    "service_method": "unarchiveWithServer",
+    "auth": "required",
+    "body": "<var:i>",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/accounts/key-connector/confirmation-details/{param}",
+    "service_method": "getConfirmationDetails",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/accounts/email-token",
+    "service_method": "requestEmailToken",
+    "body": "<var:n>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/accounts/email",
+    "service_method": "confirmEmailChange",
+    "body": "<var:s>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/webauthn/attestation-options",
+    "service_method": "getCredentialCreateOptions",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/webauthn/assertion-options",
+    "service_method": "getCredentialAssertionOptions",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/webauthn",
+    "service_method": "saveCredential",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/webauthn",
+    "service_method": "getCredentials",
+    "auth": "required",
+    "line": 1346
+  },
+  {
+    "method": "POST",
+    "url": "/webauthn/{param}/delete",
+    "service_method": "deleteCredential",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1346
+  },
+  {
+    "method": "PUT",
+    "url": "/webauthn",
+    "service_method": "updateCredential",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "/two-factor",
+    "service_method": "getTwoFactorProviders",
+    "auth": "required",
+    "line": 1372
+  },
+  {
+    "method": "GET",
+    "url": "/organizations/{param}/two-factor",
+    "service_method": "getTwoFactorOrganizationProviders",
+    "auth": "required",
+    "line": 1372
+  },
+  {
+    "method": "POST",
+    "url": "/two-factor/get-authenticator",
+    "service_method": "getTwoFactorAuthenticator",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1372
+  },
+  {
+    "method": "PUT",
+    "url": "/two-factor/authenticator",
+    "service_method": "putTwoFactorAuthenticator",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1372
+  },
+  {
+    "method": "DELETE",
+    "url": "/two-factor/authenticator",
+    "service_method": "deleteTwoFactorAuthenticator",
+    "auth": "required",
+    "line": 1372
+  },
+  {
+    "method": "POST",
+    "url": "/two-factor/get-email",
+    "service_method": "getTwoFactorEmail",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1372
+  },
+  {
+    "method": "POST",
+    "url": "/two-factor/send-email",
+    "service_method": "postTwoFactorEmailSetup",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1372
+  },
+  {
+    "method": "POST",
+    "url": "/two-factor/send-email-login",
+    "service_method": "postTwoFactorEmail",
+    "auth": "none",
+    "body": "<var:e>",
+    "line": 1372
+  },
+  {
+    "method": "PUT",
+    "url": "/two-factor/email",
+    "service_method": "putTwoFactorEmail",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1372
+  },
+  {
+    "method": "POST",
+    "url": "/two-factor/get-duo",
+    "service_method": "getTwoFactorDuo",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1372
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/{param}/two-factor/get-duo",
+    "service_method": "getTwoFactorOrganizationDuo",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1372
+  },
+  {
+    "method": "PUT",
+    "url": "/two-factor/duo",
+    "service_method": "putTwoFactorDuo",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1372
+  },
+  {
+    "method": "PUT",
+    "url": "/organizations/{param}/two-factor/duo",
+    "service_method": "putTwoFactorOrganizationDuo",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1372
+  },
+  {
+    "method": "POST",
+    "url": "/two-factor/get-yubikey",
+    "service_method": "getTwoFactorYubiKey",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1372
+  },
+  {
+    "method": "PUT",
+    "url": "/two-factor/yubikey",
+    "service_method": "putTwoFactorYubiKey",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1372
+  },
+  {
+    "method": "POST",
+    "url": "/two-factor/get-webauthn",
+    "service_method": "getTwoFactorWebAuthn",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1372
+  },
+  {
+    "method": "POST",
+    "url": "/two-factor/get-webauthn-challenge",
+    "service_method": "getTwoFactorWebAuthnChallenge",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1372
+  },
+  {
+    "method": "PUT",
+    "url": "/two-factor/webauthn",
+    "service_method": "putTwoFactorWebAuthn",
+    "auth": "required",
+    "body": "<var:i>",
+    "line": 1372
+  },
+  {
+    "method": "DELETE",
+    "url": "/two-factor/webauthn",
+    "service_method": "deleteTwoFactorWebAuthn",
+    "auth": "required",
+    "line": 1372
+  },
+  {
+    "method": "POST",
+    "url": "/two-factor/get-recover",
+    "service_method": "getTwoFactorRecover",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1372
+  },
+  {
+    "method": "PUT",
+    "url": "/two-factor/disable",
+    "service_method": "putTwoFactorDisable",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1372
+  },
+  {
+    "method": "PUT",
+    "url": "/organizations/{param}/two-factor/disable",
+    "service_method": "putTwoFactorOrganizationDisable",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1372
+  },
+  {
+    "method": "POST",
+    "url": "{param}",
+    "service_method": "constructor",
+    "auth": "required",
+    "line": 1372
+  },
+  {
+    "method": "POST",
+    "url": "/accounts/resend-new-device-otp",
+    "service_method": "resendOTP",
+    "auth": "none",
+    "body": "{ email, masterPasswordHash }",
+    "line": 1416
+  },
+  {
+    "method": "POST",
+    "url": "/reports/password-health-report-applications/",
+    "service_method": "saveCriticalApps",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1416
+  },
+  {
+    "method": "GET",
+    "url": "/reports/password-health-report-applications/{param}",
+    "service_method": "getCriticalApps",
+    "auth": "required",
+    "line": 1416
+  },
+  {
+    "method": "DELETE",
+    "url": "/reports/password-health-report-application/",
+    "service_method": "dropCriticalApp",
+    "auth": "required",
+    "line": 1416
+  },
+  {
+    "method": "GET",
+    "url": "/reports/member-cipher-details/{param}",
+    "service_method": "getMemberCipherDetails",
+    "auth": "required",
+    "line": 1416
+  },
+  {
+    "method": "GET",
+    "url": "/reports/organizations/{param}/latest",
+    "service_method": "getRiskInsightsReport$",
+    "auth": "required",
+    "line": 1416
+  },
+  {
+    "method": "POST",
+    "url": "/reports/organizations/{param}",
+    "service_method": "saveRiskInsightsReport$",
+    "auth": "required",
+    "body": "e.data",
+    "line": 1416
+  },
+  {
+    "method": "GET",
+    "url": "/reports/organizations/{param}/data/summary?startDate={param}&endDate={param}",
+    "service_method": "getRiskInsightsSummary$",
+    "auth": "required",
+    "line": 1416
+  },
+  {
+    "method": "PATCH",
+    "url": "/reports/organizations/{param}/data/summary/{param}",
+    "service_method": "updateRiskInsightsSummary$",
+    "auth": "required",
+    "body": "Object.assign(Object.assign({}, i.data), {\n  reportId: e,\n  organizationId: t\n})",
+    "line": 1416
+  },
+  {
+    "method": "GET",
+    "url": "/reports/organizations/{param}/data/application/{param}",
+    "service_method": "getRiskInsightsApplicationData$",
+    "auth": "required",
+    "line": 1416
+  },
+  {
+    "method": "PATCH",
+    "url": "/reports/organizations/{param}/data/application/{param}",
+    "service_method": "updateRiskInsightsApplicationData$",
+    "auth": "required",
+    "body": "Object.assign(Object.assign({}, i.data), {\n  id: e,\n  organizationId: t\n})",
+    "line": 1416
+  },
+  {
+    "method": "GET",
+    "url": "/tasks/{param}/metrics",
+    "service_method": "getTaskMetrics",
+    "auth": "required",
+    "line": 1416
+  },
+  {
+    "method": "GET",
+    "url": "/tasks/organization?{param}",
+    "service_method": "getAllTasks",
+    "auth": "required",
+    "line": 1416
+  },
+  {
+    "method": "GET",
+    "url": "/tasks/organization?{param}",
+    "service_method": "getAllTasks",
+    "auth": "required",
+    "line": 1416
+  },
+  {
+    "method": "POST",
+    "url": "/tasks/{param}/bulk-create",
+    "service_method": "bulkCreateTasks",
+    "auth": "required",
+    "body": "{ tasks }",
+    "line": 1416
+  },
+  {
+    "method": "GET",
+    "url": "/emergency-access/trusted",
+    "service_method": "getEmergencyAccessTrusted",
+    "auth": "required",
+    "line": 1468
+  },
+  {
+    "method": "GET",
+    "url": "/emergency-access/granted",
+    "service_method": "getEmergencyAccessGranted",
+    "auth": "required",
+    "line": 1468
+  },
+  {
+    "method": "GET",
+    "url": "/emergency-access/{param}",
+    "service_method": "getEmergencyAccess",
+    "auth": "required",
+    "line": 1468
+  },
+  {
+    "method": "GET",
+    "url": "/emergency-access/{param}/policies",
+    "service_method": "getEmergencyGrantorPolicies",
+    "auth": "required",
+    "line": 1468
+  },
+  {
+    "method": "PUT",
+    "url": "/emergency-access/{param}",
+    "service_method": "putEmergencyAccess",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1468
+  },
+  {
+    "method": "DELETE",
+    "url": "/emergency-access/{param}",
+    "service_method": "deleteEmergencyAccess",
+    "auth": "required",
+    "line": 1468
+  },
+  {
+    "method": "POST",
+    "url": "/emergency-access/invite",
+    "service_method": "postEmergencyAccessInvite",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1468
+  },
+  {
+    "method": "POST",
+    "url": "/emergency-access/{param}/reinvite",
+    "service_method": "postEmergencyAccessReinvite",
+    "auth": "required",
+    "line": 1468
+  },
+  {
+    "method": "POST",
+    "url": "/emergency-access/{param}/accept",
+    "service_method": "postEmergencyAccessAccept",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1468
+  },
+  {
+    "method": "POST",
+    "url": "/emergency-access/{param}/confirm",
+    "service_method": "postEmergencyAccessConfirm",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1468
+  },
+  {
+    "method": "POST",
+    "url": "/emergency-access/{param}/initiate",
+    "service_method": "postEmergencyAccessInitiate",
+    "auth": "required",
+    "line": 1468
+  },
+  {
+    "method": "POST",
+    "url": "/emergency-access/{param}/approve",
+    "service_method": "postEmergencyAccessApprove",
+    "auth": "required",
+    "line": 1468
+  },
+  {
+    "method": "POST",
+    "url": "/emergency-access/{param}/reject",
+    "service_method": "postEmergencyAccessReject",
+    "auth": "required",
+    "line": 1468
+  },
+  {
+    "method": "POST",
+    "url": "/emergency-access/{param}/takeover",
+    "service_method": "postEmergencyAccessTakeover",
+    "auth": "required",
+    "line": 1468
+  },
+  {
+    "method": "POST",
+    "url": "/emergency-access/{param}/password",
+    "service_method": "postEmergencyAccessPassword",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1468
+  },
+  {
+    "method": "POST",
+    "url": "/emergency-access/{param}/view",
+    "service_method": "postEmergencyAccessView",
+    "auth": "required",
+    "line": 1468
+  },
+  {
+    "method": "POST",
+    "url": "{param}",
+    "service_method": "value",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1479
+  },
+  {
+    "method": "GET",
+    "url": "{param}",
+    "service_method": "constructor",
+    "auth": "required",
+    "line": 1479
+  },
+  {
+    "method": "GET",
+    "url": "{param}",
+    "service_method": "constructor",
+    "auth": "required",
+    "line": 1479
+  },
+  {
+    "method": "GET",
+    "url": "{param}",
+    "service_method": "constructor",
+    "auth": "required",
+    "line": 1479
+  },
+  {
+    "method": "POST",
+    "url": "{param}",
+    "service_method": "constructor",
+    "auth": "required",
+    "body": "{ paymentMethod, billingAddress }",
+    "line": 1479
+  },
+  {
+    "method": "PUT",
+    "url": "{param}",
+    "service_method": "constructor",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1479
+  },
+  {
+    "method": "PUT",
+    "url": "{param}",
+    "service_method": "constructor",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1479
+  },
+  {
+    "method": "POST",
+    "url": "{param}",
+    "service_method": "constructor",
+    "auth": "required",
+    "body": "{ descriptorCode }",
+    "line": 1479
+  },
+  {
+    "method": "GET",
+    "url": "/organizations/{param}/export",
+    "service_method": "getOrganizationExport",
+    "auth": "required",
+    "line": 1527
+  },
+  {
+    "method": "POST",
+    "url": "/ciphers/import",
+    "service_method": "postImportCiphers",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1527
+  },
+  {
+    "method": "POST",
+    "url": "/ciphers/import-organization?organizationId={param}",
+    "service_method": "postImportOrganizationCiphers",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1527
+  },
+  {
+    "method": "PATCH",
+    "url": "/tasks/{param}/complete",
+    "service_method": "markAsComplete",
+    "auth": "required",
+    "line": 1527
+  },
+  {
+    "method": "GET",
+    "url": "/tasks",
+    "service_method": "fetchTasksFromApi",
+    "auth": "required",
+    "line": 1527
+  },
+  {
+    "method": "GET",
+    "url": "/organizations/{param}/groups/{param}/details",
+    "service_method": "get",
+    "auth": "required",
+    "line": 1616
+  },
+  {
+    "method": "GET",
+    "url": "/organizations/{param}/groups",
+    "service_method": "getAll",
+    "auth": "required",
+    "line": 1616
+  },
+  {
+    "method": "GET",
+    "url": "/organizations/{param}/groups/details",
+    "service_method": "getAllDetails",
+    "auth": "required",
+    "line": 1616
+  },
+  {
+    "method": "DELETE",
+    "url": "/organizations/{param}/groups/{param}",
+    "service_method": "delete",
+    "auth": "required",
+    "line": 1616
+  },
+  {
+    "method": "DELETE",
+    "url": "/organizations/{param}/groups",
+    "service_method": "deleteMany",
+    "auth": "required",
+    "line": 1616
+  },
+  {
+    "method": "POST",
+    "url": "/organizations/{param}/groups",
+    "service_method": "postGroup",
+    "auth": "required",
+    "body": "<var:t>",
+    "line": 1616
+  },
+  {
+    "method": "PUT",
+    "url": "/organizations/{param}/groups/{param}",
+    "service_method": "putGroup",
+    "auth": "required",
+    "body": "<var:i>",
+    "line": 1616
+  },
+  {
+    "method": "GET",
+    "url": "/auth-requests/pending",
+    "service_method": "getPendingAuthRequests",
+    "auth": "required",
+    "line": 1676
+  },
+  {
+    "method": "GET",
+    "url": "{param}",
+    "service_method": "getAuthRequest",
+    "auth": "required",
+    "line": 1676
+  },
+  {
+    "method": "GET",
+    "url": "{param}",
+    "service_method": "getAuthResponse",
+    "auth": "none",
+    "line": 1676
+  },
+  {
+    "method": "POST",
+    "url": "/auth-requests/admin-request",
+    "service_method": "postAdminAuthRequest",
+    "auth": "required",
+    "body": "<var:e>",
+    "line": 1676
+  },
+  {
+    "method": "POST",
+    "url": "/auth-requests/",
+    "service_method": "postAuthRequest",
+    "auth": "none",
+    "body": "<var:e>",
+    "line": 1676
+  },
+  {
+    "method": "GET",
+    "url": "{param}",
+    "service_method": "constructor",
+    "auth": "required",
+    "line": 1676
+  },
+  {
+    "method": "GET",
+    "url": "{param}",
+    "service_method": "constructor",
+    "auth": "required",
+    "line": 1676
+  },
+  {
+    "method": "POST",
+    "url": "{param}",
+    "service_method": "constructor",
+    "auth": "required",
+    "body": "<var:n>",
+    "line": 1676
+  },
+  {
+    "method": "POST",
+    "url": "{param}",
+    "service_method": "constructor",
+    "auth": "required",
+    "line": 1676
+  },
+  {
+    "method": "PUT",
+    "url": "{param}",
+    "service_method": "constructor",
+    "auth": "required",
+    "body": "{ additionalStorageGb }",
+    "line": 1676
+  },
+  {
+    "method": "POST",
+    "url": "{param}",
+    "service_method": "constructor",
+    "auth": "required",
+    "body": "{ organizationName, key, collectionName, publicKey, encryptedPrivateKey, targetProductTierType, cadence, billingAddress }",
+    "line": 1676
+  },
+  {
+    "method": "GET",
+    "url": "editedItem",
+    "service_method": "fetchWithTimeout",
+    "line": 12
+  },
+  {
+    "method": "GET",
+    "url": "editedItem",
+    "service_method": "fetchWithTimeout",
+    "line": 12
+  },
+  {
+    "method": "GET",
+    "url": "Ji(e)",
+    "service_method": "Kt",
+    "line": 12
+  },
+  {
+    "method": "GET",
+    "url": "new Request(r.url, {\n  cache: \"no-store\"\n})",
+    "service_method": "constructor",
+    "line": 216
+  },
+  {
+    "method": "GET",
+    "url": "editedItem",
+    "service_method": "nativeFetch",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "Unknown Error",
+    "service_method": "constructor",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "new Request(\"https://api.2fa.directory/v3/totp.json\")",
+    "service_method": "load2fa",
+    "line": 1346
+  },
+  {
+    "method": "GET",
+    "url": "LastPassPrivateKey<",
+    "service_method": "get",
+    "line": 1372
+  },
+  {
+    "method": "GET",
+    "url": ">LastPassPrivateKey",
+    "service_method": "post",
+    "line": 1372
+  },
+  {
+    "method": "GET",
+    "url": "new Request(i, {\n  cache: \"no-store\"\n})",
+    "service_method": "downloadAttachment",
+    "line": 1527
+  },
+  {
+    "method": "GET",
+    "url": "new Request(i, {\n  cache: \"no-store\"\n})",
+    "service_method": "constructor",
+    "line": 1666
+  },
+  {
+    "method": "GET",
+    "url": "s.p#.module.wasm",
+    "line": 1678
+  }
+]

@@ -1,0 +1,18 @@
+[1] GET iosWebView
+    method  : S()
+
+[2] GET <var:e>
+    method  : checkNetworkConnectivity()
+
+[3] GET <var:e>
+    method  : checkConnectivity()
+
+[4] GET <var:e>
+    method  : d()
+
+[5] GET <var:e>
+
+[6] GET <var:e>
+
+[7] GET [0-5]\d
+    headers : accept: application/json, <var:r>: n[r]

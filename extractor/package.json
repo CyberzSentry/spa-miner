@@ -1,0 +1,15 @@
+{
+  "name": "spa-api-extractor",
+  "version": "1.0.0",
+  "description": "Extract API call definitions from compiled SPA bundles",
+  "main": "extract.js",
+  "scripts": {
+    "extract": "node extract.js"
+  },
+  "dependencies": {
+    "@babel/generator": "^7.24.0",
+    "@babel/parser": "^7.24.0",
+    "@babel/traverse": "^7.24.0",
+    "@babel/types": "^7.24.0"
+  }
+}

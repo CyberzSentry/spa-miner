@@ -1,0 +1,8 @@
+[1] GET @adobe/reactor-
+    method  : resolveResourcePack()
+
+[2] GET VE(a)
+
+[3] GET a.corsUrl&ts=new Date().getTime()
+    method  : fireCORS()
+    headers : Content-Type: application/x-www-form-urlencoded

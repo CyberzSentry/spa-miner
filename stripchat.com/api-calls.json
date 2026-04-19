@@ -1,0 +1,69 @@
+[
+  {
+    "method": "POST",
+    "url": "<var:e>",
+    "body": "l.payload",
+    "headers": "c",
+    "line": 8
+  },
+  {
+    "method": "GET",
+    "url": "this.urlObject.href",
+    "service_method": "send",
+    "body": "this.body",
+    "headers": "ii(this.options.headers)",
+    "line": 39
+  },
+  {
+    "method": "GET",
+    "url": "/ssr/device",
+    "line": 39
+  },
+  {
+    "method": "GET",
+    "url": "<var:e>",
+    "service_method": "mE",
+    "line": 39
+  },
+  {
+    "method": "GET",
+    "url": "messenger.messages.tip",
+    "service_method": "hZ",
+    "line": 42
+  },
+  {
+    "method": "GET",
+    "url": "messenger.messages.tip",
+    "service_method": "hZ",
+    "line": 42
+  },
+  {
+    "method": "GET",
+    "url": "<var:e>",
+    "line": 42
+  },
+  {
+    "method": "GET",
+    "url": "...e",
+    "service_method": "constructor",
+    "line": 52
+  },
+  {
+    "method": "POST",
+    "url": "<var:e>",
+    "body": "<var:t>",
+    "line": 52
+  },
+  {
+    "method": "GET",
+    "url": "ClickOnModelEvent",
+    "line": 52
+  },
+  {
+    "method": "GET",
+    "url": "{param}{param}",
+    "body": "n ? JSON.stringify(n) : void 0",
+    "headers": "{\n  \"X-Connection-Key\": t\n}",
+    "line": 52
+  }
+]

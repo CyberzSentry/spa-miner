@@ -1,0 +1,42 @@
+[
+  {
+    "method": "GET",
+    "url": "iosWebView",
+    "service_method": "S",
+    "line": 2
+  },
+  {
+    "method": "GET",
+    "url": "<var:e>",
+    "service_method": "checkNetworkConnectivity",
+    "line": 6
+  },
+  {
+    "method": "GET",
+    "url": "<var:e>",
+    "service_method": "checkConnectivity",
+    "line": 6
+  },
+  {
+    "method": "GET",
+    "url": "<var:e>",
+    "service_method": "d",
+    "line": 6
+  },
+  {
+    "method": "GET",
+    "url": "<var:e>",
+    "line": 6
+  },
+  {
+    "method": "GET",
+    "url": "<var:e>",
+    "line": 126
+  },
+  {
+    "method": "GET",
+    "url": "[0-5]\\d",
+    "headers": "accept: application/json, <var:r>: n[r]",
+    "line": 2
+  }
+]

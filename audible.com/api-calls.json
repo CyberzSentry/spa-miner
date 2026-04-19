@@ -1,0 +1,20 @@
+[
+  {
+    "method": "GET",
+    "url": "@adobe/reactor-",
+    "service_method": "resolveResourcePack",
+    "line": 7360
+  },
+  {
+    "method": "GET",
+    "url": "VE(a)",
+    "line": 16052
+  },
+  {
+    "method": "GET",
+    "url": "a.corsUrl&ts=new Date().getTime()",
+    "service_method": "fireCORS",
+    "headers": "Content-Type: application/x-www-form-urlencoded",
+    "line": 29157
+  }
+]

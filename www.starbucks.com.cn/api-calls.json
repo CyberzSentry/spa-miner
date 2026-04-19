@@ -1,0 +1,22 @@
+[
+  {
+    "method": "GET",
+    "url": "[object Undefined]",
+    "service_method": "n",
+    "body": "\"\"",
+    "line": 365
+  },
+  {
+    "method": "GET",
+    "url": "i.url",
+    "service_method": "l",
+    "body": "\"\"",
+    "line": 365
+  },
+  {
+    "method": "POST",
+    "url": "n.url",
+    "body": "<var:e>",
+    "line": 365
+  }
+]

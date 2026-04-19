@@ -1,0 +1,10 @@
+[1] GET [object Undefined]
+    method  : n()
+    body    : ""
+
+[2] GET i.url
+    method  : l()
+    body    : ""
+
+[3] POST n.url
+    body    : <var:e>

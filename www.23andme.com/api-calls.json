@@ -1,0 +1,65 @@
+[
+  {
+    "method": "GET",
+    "url": "\\u2700-\\u27bf",
+    "service_method": "fetchStyleSheet",
+    "line": 82
+  },
+  {
+    "method": "GET",
+    "url": "\\u2700-\\u27bf",
+    "service_method": "fetchRetry",
+    "headers": "Object.assign({}, o.headers, {\n  \"x-nextjs-data\": \"1\"\n})",
+    "line": 82
+  },
+  {
+    "method": "POST",
+    "url": "<var:t>",
+    "service_method": "send",
+    "body": "r.data",
+    "line": 237
+  },
+  {
+    "method": "POST",
+    "url": "(?:#([a-f0-9]{3,8}))",
+    "service_method": "fetchStrategy",
+    "body": "t.data",
+    "line": 237
+  },
+  {
+    "method": "GET",
+    "url": "e.remoteConfigurationProxy ? e.remoteConfigurationProxy : `https://sdk-configuration.${buildEndpointHost(\"rum\", e)}/v1/${encodeURIComponent(e.remoteCo",
+    "service_method": "fetchRemoteConfiguration",
+    "line": 237
+  },
+  {
+    "method": "POST",
+    "url": "/api/email-capture/",
+    "body": "{ email, campaign, locale, source }",
+    "headers": "{\n  \"content-type\": \"application/json\"\n}",
+    "line": 248
+  },
+  {
+    "method": "GET",
+    "url": "/api/context/?{param}",
+    "headers": "{\n  Accept: \"application/json\"\n}",
+    "line": 248
+  },
+  {
+    "method": "GET",
+    "url": "https://www.23andme.com{param}",
+    "line": 573
+  },
+  {
+    "method": "GET",
+    "url": "{param}",
+    "line": 575
+  },
+  {
+    "method": "POST",
+    "url": "<var:localEmailEndpoint>",
+    "body": "<var:data>",
+    "headers": "{\n  'content-type': 'application/json'\n}",
+    "line": 845
+  }
+]

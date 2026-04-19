@@ -1,0 +1,40 @@
+[1] GET \u2700-\u27bf
+    method  : fetchStyleSheet()
+
+[2] GET \u2700-\u27bf
+    method  : fetchRetry()
+    headers : Object.assign({}, o.headers, {
+  "x-nextjs-data": "1"
+})
+
+[3] POST <var:t>
+    method  : send()
+    body    : r.data
+
+[4] POST (?:#([a-f0-9]{3,8}))
+    method  : fetchStrategy()
+    body    : t.data
+
+[5] GET e.remoteConfigurationProxy ? e.remoteConfigurationProxy : `https://sdk-configuration.${buildEndpointHost("rum", e)}/v1/${encodeURIComponent(e.remoteCo
+    method  : fetchRemoteConfiguration()
+
+[6] POST /api/email-capture/
+    body    : { email, campaign, locale, source }
+    headers : {
+  "content-type": "application/json"
+}
+
+[7] GET /api/context/?{param}
+    headers : {
+  Accept: "application/json"
+}
+
+[8] GET https://www.23andme.com{param}
+
+[9] GET {param}
+
+[10] POST <var:localEmailEndpoint>
+    body    : <var:data>
+    headers : {
+  'content-type': 'application/json'
+}

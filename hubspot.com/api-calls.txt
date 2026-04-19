@@ -1,0 +1,45 @@
+[1] GET https://wtcfns.hubspot.com/wt-api/current-user
+
+[2] GET {param}{param}
+
+[3] GET hsdbg
+
+[4] GET c.dataset.src
+
+[5] GET _hsScanningMode
+
+[6] GET c.dataset.src
+
+[7] GET http://localhost:1442/check-if-local-dev-server?{param}
+    method  : setUpLocalDevUrl()
+
+[8] POST _hspb_loaded
+    body    : <var:t>
+    headers : {
+  "Content-Type": "application/json"
+}
+
+[9] GET {param}{param}{param}
+    headers : {
+  Accept: "application/json"
+}
+
+[10] POST _hspb_loaded
+    method  : postActivity()
+    body    : <var:n>
+    headers : {
+  "Content-Type": "application/json"
+}
+
+[11] GET _hspb_loaded
+
+[12] GET {param}{param}
+    method  : reportEmptyGeolocation()
+
+[13] POST _hsp
+    method  : T()
+    body    : <var:e>
+    headers : Content-type: application/json
+
+[14] GET _hspb_loaded
+    method  : httpGet()

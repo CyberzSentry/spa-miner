@@ -1,0 +1,23 @@
+[1] POST The operation was aborted.
+    method  : o()
+    body    : <var:l>
+
+[2] GET The operation was aborted.
+    method  : l()
+
+[3] GET The operation was aborted.
+    method  : l()
+    headers : n
+
+[4] POST /.wf_graphql/csrf
+    method  : l()
+    headers : {
+  "X-Requested-With": "XMLHttpRequest"
+}
+
+[5] GET The operation was aborted.
+    method  : l()
+    headers : n
+
+[6] POST w--redirected-checked
+    body    : <var:t>
